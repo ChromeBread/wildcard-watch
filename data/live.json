@@ -21,16 +21,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:lMRhJVQcAwc",
-   "platform": "youtube",
-   "member": "idna",
-   "title": "[ ART ] Part 2 Drawing my team! Draw with me!",
-   "url": "https://www.youtube.com/watch?v=lMRhJVQcAwc",
-   "thumb": "https://i.ytimg.com/vi/lMRhJVQcAwc/mqdefault.jpg",
-   "startedAt": "2026-11-28T19:00:29Z",
-   "state": "live"
-  },
-  {
    "id": "yt:ctw1Q-4-fJY",
    "platform": "youtube",
    "member": "rachie",
@@ -39,6 +29,16 @@
    "thumb": "https://i.ytimg.com/vi/ctw1Q-4-fJY/mqdefault.jpg",
    "startedAt": "2026-11-29T00:30:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:lMRhJVQcAwc",
+   "platform": "youtube",
+   "member": "idna",
+   "title": "[ ART ] Part 2 Drawing my team! Draw with me!",
+   "url": "https://www.youtube.com/watch?v=lMRhJVQcAwc",
+   "thumb": "https://i.ytimg.com/vi/lMRhJVQcAwc/mqdefault.jpg",
+   "startedAt": "2026-11-28T19:00:29Z",
+   "state": "live"
   }
  ],
  "twitch": [
