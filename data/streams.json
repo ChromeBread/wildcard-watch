@@ -1,14 +1,23 @@
 {
  "streams": [
   {
+   "id": "yt:Zgtu_Py0Km0",
+   "platform": "youtube",
+   "member": "monii",
+   "title": "Let's chill a little ~  / !EP !bagel",
+   "url": "https://www.youtube.com/watch?v=Zgtu_Py0Km0",
+   "thumb": "https://i.ytimg.com/vi/Zgtu_Py0Km0/mqdefault.jpg",
+   "startedAt": "2026-11-29T01:00:58Z"
+  },
+  {
    "id": "tw:321356139870",
    "platform": "twitch",
    "member": "monii",
    "title": "Let's chill a little ~  / !EP !bagel",
-   "url": "https://www.twitch.tv/videos/2943845968",
-   "thumb": "https://vod-secure.twitch.tv/_404/404_processing_320x180.png",
-   "startedAt": "2026-11-29T01:00:56Z",
-   "endedAt": "2026-11-29T01:00:59Z"
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-11-29T01:00:51Z"
   },
   {
    "id": "yt:ctw1Q-4-fJY",
