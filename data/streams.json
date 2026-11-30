@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "cz:16440000",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "사이버 감기 옮기기 방🤧 오면 옮음ㅋ",
+   "url": "https://chzzk.naver.com/video/16440000",
+   "thumb": "https://video-phinf.pstatic.net/20261130_118/1796042389495JzDfa_JPEG/j1pfMycIU8_01.jpg",
+   "startedAt": "2026-11-30T11:02:32Z",
+   "endedAt": "2026-11-30T12:39:46Z"
+  },
+  {
    "id": "tw:321677759328",
    "platform": "twitch",
    "member": "ironmouse",
