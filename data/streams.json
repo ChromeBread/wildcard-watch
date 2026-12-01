@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318538826851",
+   "platform": "twitch",
+   "member": "rin-penrose",
+   "title": "It's time. ✧ !discord !longs !twc",
+   "game": "Umamusume: Pretty Derby",
+   "url": "https://www.twitch.tv/rinpenrose",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
+   "startedAt": "2026-12-01T22:00:27Z"
+  },
+  {
    "id": "tw:318535363555",
    "platform": "twitch",
    "member": "eerie",
