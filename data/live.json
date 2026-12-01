@@ -37,8 +37,8 @@
    "title": "singing in the sunset",
    "url": "https://www.youtube.com/watch?v=7O9zqPnxSkk",
    "thumb": "https://i.ytimg.com/vi/7O9zqPnxSkk/mqdefault.jpg",
-   "startedAt": "2026-12-01T10:00:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-01T10:13:01Z",
+   "state": "live"
   },
   {
    "id": "yt:VImlPnfZ7Go",
@@ -61,6 +61,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:316395367273",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "singing in the sunset!",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-01T10:12:52Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
