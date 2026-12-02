@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:7LpVULuStGA",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【DEADLOCK】just wanna rem and chill【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=7LpVULuStGA",
+   "thumb": "https://i.ytimg.com/vi/7LpVULuStGA/mqdefault.jpg",
+   "startedAt": "2026-12-02T01:34:02Z"
+  },
+  {
    "id": "tw:318538826851",
    "platform": "twitch",
    "member": "rin-penrose",
