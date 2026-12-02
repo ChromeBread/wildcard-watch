@@ -1,16 +1,6 @@
 {
  "youtube": [
   {
-   "id": "yt:LlsHVf8lxbA",
-   "platform": "youtube",
-   "member": "alpha-betta",
-   "title": "Making a List, Checking It Twice... or Maybe Five Times【CHATTING】",
-   "url": "https://www.youtube.com/watch?v=LlsHVf8lxbA",
-   "thumb": "https://i.ytimg.com/vi/LlsHVf8lxbA/mqdefault.jpg",
-   "startedAt": "2026-12-02T12:00:34Z",
-   "state": "live"
-  },
-  {
    "id": "yt:sTR5ynLvraQ",
    "platform": "youtube",
    "member": "alpha-betta",
@@ -99,6 +89,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:LlsHVf8lxbA",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Making a List, Checking It Twice... or Maybe Five Times【CHATTING】",
+   "url": "https://www.youtube.com/watch?v=LlsHVf8lxbA",
+   "thumb": "https://i.ytimg.com/vi/LlsHVf8lxbA/mqdefault.jpg",
+   "startedAt": "2026-12-02T12:00:34Z",
+   "state": "live"
   }
  ],
  "twitch": [
