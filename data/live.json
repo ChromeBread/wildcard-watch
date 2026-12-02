@@ -89,37 +89,15 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:LlsHVf8lxbA",
-   "platform": "youtube",
-   "member": "alpha-betta",
-   "title": "Making a List, Checking It Twice... or Maybe Five Times【CHATTING】",
-   "url": "https://www.youtube.com/watch?v=LlsHVf8lxbA",
-   "thumb": "https://i.ytimg.com/vi/LlsHVf8lxbA/mqdefault.jpg",
-   "startedAt": "2026-12-02T12:00:34Z",
-   "state": "live"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:316791304305",
-   "platform": "twitch",
-   "member": "alpha-betta",
-   "title": "christmas wishlist! - !cover !music !555 !dono !throne !secret",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/alphabettavt",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alphabettavt-320x180.jpg",
-   "startedAt": "2026-12-02T12:00:21Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": [
   {
    "id": "cz:live22535123",
    "platform": "chzzk",
    "member": "terri",
-   "title": "틀딱 모여라~~ 사이버 경로당 노래방🥰",
+   "title": "진정하고 여유롭게 아주르 생활을 즐기기...💖",
    "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
    "thumb": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/26867808/live/22535123/record/62436300/thumbnail/image_480.jpg",
    "startedAt": "2026-12-02T10:01:28Z",
