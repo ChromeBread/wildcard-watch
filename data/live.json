@@ -21,6 +21,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:WDzcCyIpbag",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【GTAV - Story mode #03 】How to fix your marriage type shi- 【RioFukai】",
+   "url": "https://www.youtube.com/watch?v=WDzcCyIpbag",
+   "thumb": "https://i.ytimg.com/vi/WDzcCyIpbag/mqdefault.jpg",
+   "startedAt": "2026-12-03T11:02:09Z",
+   "state": "live"
+  },
+  {
    "id": "yt:i7PcWYg6uWw",
    "platform": "youtube",
    "member": "rio-fukai",
@@ -28,16 +38,6 @@
    "url": "https://www.youtube.com/watch?v=i7PcWYg6uWw",
    "thumb": "https://i.ytimg.com/vi/i7PcWYg6uWw/mqdefault.jpg",
    "startedAt": "2026-12-05T11:30:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:WDzcCyIpbag",
-   "platform": "youtube",
-   "member": "rio-fukai",
-   "title": "【GTAV - Story mode #03 】How to fix your marriage type shi- 【RioFukai】",
-   "url": "https://www.youtube.com/watch?v=WDzcCyIpbag",
-   "thumb": "https://i.ytimg.com/vi/WDzcCyIpbag/mqdefault.jpg",
-   "startedAt": "2026-12-03T11:00:00Z",
    "state": "upcoming"
   },
   {
@@ -49,6 +49,16 @@
    "thumb": "https://i.ytimg.com/vi/z6wwMguVVzs/mqdefault.jpg",
    "startedAt": "2026-12-04T01:00:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:X-c441AZiqw",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "【Letter X Karaoke】Only Singing Songs That Start With X! #歌枠 #karaoke",
+   "url": "https://www.youtube.com/watch?v=X-c441AZiqw",
+   "thumb": "https://i.ytimg.com/vi/X-c441AZiqw/mqdefault.jpg",
+   "startedAt": "2026-12-03T11:01:13Z",
+   "state": "live"
   },
   {
    "id": "yt:ghAcsaiKuOA",
@@ -68,16 +78,6 @@
    "url": "https://www.youtube.com/watch?v=vX5sBPBGmko",
    "thumb": "https://i.ytimg.com/vi/vX5sBPBGmko/mqdefault.jpg",
    "startedAt": "2026-12-04T03:00:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:X-c441AZiqw",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "【Letter X Karaoke】Only Singing Songs That Start With X! #歌枠 #karaoke",
-   "url": "https://www.youtube.com/watch?v=X-c441AZiqw",
-   "thumb": "https://i.ytimg.com/vi/X-c441AZiqw/mqdefault.jpg",
-   "startedAt": "2026-12-03T11:00:00Z",
    "state": "upcoming"
   },
   {
@@ -121,6 +121,28 @@
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-03T04:55:31Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316376967784",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Only singing songs that start with X!! | Chat Challenge: Start your message with the letter X... or else!",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-03T11:01:04Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316404497001",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "【GTAV - Story mode #03 】How to fix your marriage type shi- 【RioFukai】 !original !cover !social",
+   "game": "Grand Theft Auto V",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-03T11:02:05Z",
    "state": "live"
   }
  ],
