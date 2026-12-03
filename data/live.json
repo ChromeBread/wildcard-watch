@@ -61,6 +61,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:937gBbZFzLA",
+   "platform": "youtube",
+   "member": "phoebe",
+   "title": "【TLoZ: Ocarina of Time】 Play and Yap!!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "url": "https://www.youtube.com/watch?v=937gBbZFzLA",
+   "thumb": "https://i.ytimg.com/vi/937gBbZFzLA/mqdefault.jpg",
+   "startedAt": "2026-12-03T22:01:36Z",
+   "state": "live"
+  },
+  {
    "id": "yt:NGKLqPM_lcY",
    "platform": "youtube",
    "member": "phoebe",
@@ -78,16 +88,6 @@
    "url": "https://www.youtube.com/watch?v=ubV1oRLklLo",
    "thumb": "https://i.ytimg.com/vi/ubV1oRLklLo/mqdefault.jpg",
    "startedAt": "2026-12-04T22:00:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:937gBbZFzLA",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【TLoZ: Ocarina of Time】 Play and Yap!!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=937gBbZFzLA",
-   "thumb": "https://i.ytimg.com/vi/937gBbZFzLA/mqdefault.jpg",
-   "startedAt": "2026-12-03T22:00:00Z",
    "state": "upcoming"
   },
   {
@@ -131,6 +131,17 @@
    "url": "https://www.twitch.tv/hackerling",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
    "startedAt": "2026-12-03T20:25:01Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:320137228247",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【TLoZ: Ocarina of Time】 Play and Yap!!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "The Legend of Zelda: Ocarina of Time",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-03T22:01:27Z",
    "state": "live"
   }
  ],
