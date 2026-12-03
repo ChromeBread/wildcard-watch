@@ -77,7 +77,7 @@
    "title": "【Letter X Karaoke】Only Singing Songs That Start With X! #歌枠 #karaoke",
    "url": "https://www.youtube.com/watch?v=X-c441AZiqw",
    "thumb": "https://i.ytimg.com/vi/X-c441AZiqw/mqdefault.jpg",
-   "startedAt": "2026-12-03T10:00:00Z",
+   "startedAt": "2026-12-03T10:15:00Z",
    "state": "upcoming"
   },
   {
@@ -124,5 +124,16 @@
    "state": "live"
   }
  ],
- "chzzk": []
+ "chzzk": [
+  {
+   "id": "cz:live22553686",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "엉덩이 주사 맞고왓음😭(7시 30분부터 오버더월 합방!)",
+   "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
+   "thumb": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/26867808/live/22553686/record/62462870/thumbnail/image_480.jpg",
+   "startedAt": "2026-12-03T10:00:36Z",
+   "state": "live"
+  }
+ ]
 }
