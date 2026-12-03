@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:rawrZ1WmpK0",
+   "platform": "youtube",
+   "member": "mage-mimi",
+   "title": "【 Chatting 】WERK WERK WERK WERK WERK",
+   "url": "https://www.youtube.com/watch?v=rawrZ1WmpK0",
+   "thumb": "https://i.ytimg.com/vi/rawrZ1WmpK0/mqdefault.jpg",
+   "startedAt": "2026-12-03T18:45:46Z"
+  },
+  {
    "id": "yt:SIoQ1lEUT0k",
    "platform": "youtube",
    "member": "idna",
