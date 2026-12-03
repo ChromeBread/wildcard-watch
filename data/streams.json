@@ -20,23 +20,24 @@
    "startedAt": "2026-12-03T11:02:05Z"
   },
   {
+   "id": "tw:316376967784",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Only singing songs that start with X!! | Chat Challenge: Start your message with the letter X... or else!",
+   "url": "https://www.twitch.tv/videos/2947901093",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/e49be704e97243d38d63_kirispica_316376967784_1796295664//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-03T11:01:14Z",
+   "endedAt": "2026-12-03T12:12:53Z"
+  },
+  {
    "id": "yt:X-c441AZiqw",
    "platform": "youtube",
    "member": "kirispica",
    "title": "【Letter X Karaoke】Only Singing Songs That Start With X! #歌枠 #karaoke",
    "url": "https://www.youtube.com/watch?v=X-c441AZiqw",
    "thumb": "https://i.ytimg.com/vi/X-c441AZiqw/mqdefault.jpg",
-   "startedAt": "2026-12-03T11:01:13Z"
-  },
-  {
-   "id": "tw:316376967784",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "Only singing songs that start with X!! | Chat Challenge: Start your message with the letter X... or else!",
-   "game": "Music",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-03T11:01:04Z"
+   "startedAt": "2026-12-03T11:01:13Z",
+   "endedAt": "2026-12-03T12:10:54Z"
   },
   {
    "id": "tw:320131213655",
