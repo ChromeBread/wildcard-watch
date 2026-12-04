@@ -109,30 +109,8 @@
    "thumb": "https://i.ytimg.com/vi/N80KvBn-ZWI/mqdefault.jpg",
    "startedAt": "2026-12-05T04:00:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:Ob3Bz12PYUE",
-   "platform": "youtube",
-   "member": "rio-fukai",
-   "title": "【R.E.P.O.】DistrictV2 UwU cafe REPO collab!!【RioFukai 】",
-   "url": "https://www.youtube.com/watch?v=Ob3Bz12PYUE",
-   "thumb": "https://i.ytimg.com/vi/Ob3Bz12PYUE/mqdefault.jpg",
-   "startedAt": "2026-12-04T04:05:10Z",
-   "state": "live"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:316379441256",
-   "platform": "twitch",
-   "member": "rio-fukai",
-   "title": "DistrictV2 UwU cafe REPO collab!!【RioFukai】 !original !cover !social",
-   "game": "R.E.P.O.",
-   "url": "https://www.twitch.tv/riofukai",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
-   "startedAt": "2026-12-04T04:05:01Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": []
 }
