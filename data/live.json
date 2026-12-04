@@ -71,6 +71,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:ubV1oRLklLo",
+   "platform": "youtube",
+   "member": "phoebe",
+   "title": "【Petit Planet】 Release Day HYPE!!! So cute!! So cozy!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "url": "https://www.youtube.com/watch?v=ubV1oRLklLo",
+   "thumb": "https://i.ytimg.com/vi/ubV1oRLklLo/mqdefault.jpg",
+   "startedAt": "2026-12-04T22:02:37Z",
+   "state": "live"
+  },
+  {
    "id": "yt:NGKLqPM_lcY",
    "platform": "youtube",
    "member": "phoebe",
@@ -78,16 +88,6 @@
    "url": "https://www.youtube.com/watch?v=NGKLqPM_lcY",
    "thumb": "https://i.ytimg.com/vi/NGKLqPM_lcY/mqdefault.jpg",
    "startedAt": "2026-12-05T17:00:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:ubV1oRLklLo",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Petit Planet】 Release Day HYPE!!! So cute!! So cozy!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=ubV1oRLklLo",
-   "thumb": "https://i.ytimg.com/vi/ubV1oRLklLo/mqdefault.jpg",
-   "startedAt": "2026-12-04T22:00:00Z",
    "state": "upcoming"
   },
   {
@@ -111,6 +111,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:320149178711",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【Petit Planet】 Release Day HYPE!!! So cute!! So cozy!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "Petit Planet",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-04T22:02:30Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
