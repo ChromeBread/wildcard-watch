@@ -1,16 +1,6 @@
 {
  "youtube": [
   {
-   "id": "yt:d4bX4RWTC68",
-   "platform": "youtube",
-   "member": "alpha-betta",
-   "title": "Feesh Takes Center Stage🎤🐟【KARAOKE】#karaoke #歌枠",
-   "url": "https://www.youtube.com/watch?v=d4bX4RWTC68",
-   "thumb": "https://i.ytimg.com/vi/d4bX4RWTC68/mqdefault.jpg",
-   "startedAt": "2026-12-04T12:01:45Z",
-   "state": "live"
-  },
-  {
    "id": "yt:sTR5ynLvraQ",
    "platform": "youtube",
    "member": "alpha-betta",
@@ -119,6 +109,16 @@
    "thumb": "https://i.ytimg.com/vi/N80KvBn-ZWI/mqdefault.jpg",
    "startedAt": "2026-12-05T04:00:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:d4bX4RWTC68",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Feesh Takes Center Stage🎤🐟【KARAOKE】#karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=d4bX4RWTC68",
+   "thumb": "https://i.ytimg.com/vi/d4bX4RWTC68/mqdefault.jpg",
+   "startedAt": "2026-12-04T12:01:45Z",
+   "state": "live"
   }
  ],
  "twitch": [
