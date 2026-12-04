@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:z6wwMguVVzs",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【AM I NIMA】No, this is Doki【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=z6wwMguVVzs",
+   "thumb": "https://i.ytimg.com/vi/z6wwMguVVzs/mqdefault.jpg",
+   "startedAt": "2026-12-04T01:03:08Z"
+  },
+  {
    "id": "yt:937gBbZFzLA",
    "platform": "youtube",
    "member": "phoebe",
