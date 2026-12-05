@@ -41,16 +41,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:QnZyScOuSSw",
-   "platform": "youtube",
-   "member": "tsunamicat",
-   "title": "[LIVE] BIRTHDAY STREAM + DOODLENAMI DEBUT",
-   "url": "https://www.youtube.com/watch?v=QnZyScOuSSw",
-   "thumb": "https://i.ytimg.com/vi/QnZyScOuSSw/mqdefault.jpg",
-   "startedAt": "2026-12-05T02:10:11Z",
-   "state": "live"
-  },
-  {
    "id": "yt:QvNjJZRJ9M0",
    "platform": "youtube",
    "member": "tsunamicat",
@@ -99,6 +89,16 @@
    "thumb": "https://i.ytimg.com/vi/N80KvBn-ZWI/mqdefault.jpg",
    "startedAt": "2026-12-05T04:00:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:QnZyScOuSSw",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] BIRTHDAY STREAM + DOODLENAMI DEBUT",
+   "url": "https://www.youtube.com/watch?v=QnZyScOuSSw",
+   "thumb": "https://i.ytimg.com/vi/QnZyScOuSSw/mqdefault.jpg",
+   "startedAt": "2026-12-05T02:10:11Z",
+   "state": "live"
   },
   {
    "id": "yt:8GPwbtkeLA8",
