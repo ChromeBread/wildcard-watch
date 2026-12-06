@@ -27,8 +27,8 @@
    "title": "Song requests open!! 🎄【Singing & Piano】  Request a song! #karaoke #piano",
    "url": "https://www.youtube.com/watch?v=u-jw56rHKnk",
    "thumb": "https://i.ytimg.com/vi/u-jw56rHKnk/mqdefault.jpg",
-   "startedAt": "2026-12-06T05:30:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-06T05:32:16Z",
+   "state": "live"
   },
   {
    "id": "yt:vX5sBPBGmko",
@@ -92,6 +92,17 @@
    "url": "https://www.twitch.tv/amalee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
    "startedAt": "2026-12-06T01:16:43Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316417066473",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Song requests open!! 🎄Singing & Piano! !songlist",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-06T05:32:07Z",
    "state": "live"
   }
  ],
