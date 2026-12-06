@@ -1,14 +1,23 @@
 {
  "streams": [
   {
+   "id": "yt:chOmpRNm_as",
+   "platform": "youtube",
+   "member": "monii",
+   "title": "IT'S BEEN A WHILE... HASN'T IT...",
+   "url": "https://www.youtube.com/watch?v=chOmpRNm_as",
+   "thumb": "https://i.ytimg.com/vi/chOmpRNm_as/mqdefault.jpg",
+   "startedAt": "2026-12-06T23:20:33Z"
+  },
+  {
    "id": "tw:321786885472",
    "platform": "twitch",
    "member": "monii",
    "title": "IT'S BEEN A WHILE... HASN'T IT... / !EP !bagel",
-   "url": "https://www.twitch.tv/videos/2951517028",
-   "thumb": "https://vod-secure.twitch.tv/_404/404_processing_320x180.png",
-   "startedAt": "2026-12-06T23:20:33Z",
-   "endedAt": "2026-12-06T23:20:35Z"
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-06T23:20:29Z"
   },
   {
    "id": "tw:318803792728",
