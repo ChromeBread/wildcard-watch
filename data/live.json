@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:NIhcM9CphxA",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【Karaoke歌枠】Sunday....? RioRadio!!【RioFukai｜深海璃零】",
+   "url": "https://www.youtube.com/watch?v=NIhcM9CphxA",
+   "thumb": "https://i.ytimg.com/vi/NIhcM9CphxA/mqdefault.jpg",
+   "startedAt": "2026-12-06T13:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:1Ts8FQT_Pjc",
    "platform": "youtube",
    "member": "dokibird",
