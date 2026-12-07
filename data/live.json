@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:eoPibgSTwEQ",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Something Smells Fishy...🎤🐟【KARAOKE】#karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=eoPibgSTwEQ",
+   "thumb": "https://i.ytimg.com/vi/eoPibgSTwEQ/mqdefault.jpg",
+   "startedAt": "2026-12-11T12:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:NIhcM9CphxA",
    "platform": "youtube",
    "member": "rio-fukai",
