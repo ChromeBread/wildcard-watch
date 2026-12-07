@@ -27,17 +27,18 @@
    "title": "IT'S BEEN A WHILE... HASN'T IT...",
    "url": "https://www.youtube.com/watch?v=chOmpRNm_as",
    "thumb": "https://i.ytimg.com/vi/chOmpRNm_as/mqdefault.jpg",
-   "startedAt": "2026-12-06T23:20:33Z"
+   "startedAt": "2026-12-06T23:20:33Z",
+   "endedAt": "2026-12-07T02:32:14Z"
   },
   {
    "id": "tw:321786885472",
    "platform": "twitch",
    "member": "monii",
    "title": "IT'S BEEN A WHILE... HASN'T IT... / !EP !bagel",
-   "game": "Music",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-06T23:20:29Z"
+   "url": "https://www.twitch.tv/videos/2951517028",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/b35d8c5c908531675d7d_moniibagel_321786885472_1796599229//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-06T23:20:33Z",
+   "endedAt": "2026-12-07T02:33:41Z"
   },
   {
    "id": "tw:318803792728",

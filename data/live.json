@@ -17,7 +17,7 @@
    "title": "【VRChat】 First real spica 3D VRChat stream!!",
    "url": "https://www.youtube.com/watch?v=vX5sBPBGmko",
    "thumb": "https://i.ytimg.com/vi/vX5sBPBGmko/mqdefault.jpg",
-   "startedAt": "2026-12-07T03:00:00Z",
+   "startedAt": "2026-12-07T03:30:00Z",
    "state": "upcoming"
   },
   {
@@ -49,16 +49,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:chOmpRNm_as",
-   "platform": "youtube",
-   "member": "monii",
-   "title": "IT'S BEEN A WHILE... HASN'T IT...",
-   "url": "https://www.youtube.com/watch?v=chOmpRNm_as",
-   "thumb": "https://i.ytimg.com/vi/chOmpRNm_as/mqdefault.jpg",
-   "startedAt": "2026-12-06T23:20:33Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -71,17 +61,6 @@
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-07T01:10:07Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:321786885472",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "IT'S BEEN A WHILE... HASN'T IT... / !EP !bagel",
-   "game": "Music",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-06T23:20:29Z",
    "state": "live"
   }
  ],
