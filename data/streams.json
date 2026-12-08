@@ -1,23 +1,24 @@
 {
  "streams": [
   {
+   "id": "tw:316427744361",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "【PEAK】Dv2 No Loss Santos back in the game (ft. Leia, Daiya, Hyuni)!original !cover !social",
+   "url": "https://www.twitch.tv/videos/2952977957",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/d6a101d35fc3369c73b4_riofukai_316427744361_1796747436//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-08T16:30:42Z",
+   "endedAt": "2026-12-08T20:50:33Z"
+  },
+  {
    "id": "yt:eeyogIkI5LE",
    "platform": "youtube",
    "member": "rio-fukai",
    "title": "【PEAK part2】Dv2 No Loss Santos back in the game (ft. Leia, Daiya, Hyuni)【RioFukai 】",
    "url": "https://www.youtube.com/watch?v=eeyogIkI5LE",
    "thumb": "https://i.ytimg.com/vi/eeyogIkI5LE/mqdefault.jpg",
-   "startedAt": "2026-12-08T16:30:39Z"
-  },
-  {
-   "id": "tw:316427744361",
-   "platform": "twitch",
-   "member": "rio-fukai",
-   "title": "【PEAK】Dv2 No Loss Santos back in the game (ft. Leia, Daiya, Hyuni)!original !cover !social",
-   "game": "PEAK",
-   "url": "https://www.twitch.tv/riofukai",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
-   "startedAt": "2026-12-08T16:30:36Z"
+   "startedAt": "2026-12-08T16:30:39Z",
+   "endedAt": "2026-12-08T20:50:43Z"
   },
   {
    "id": "tw:316399060072",
