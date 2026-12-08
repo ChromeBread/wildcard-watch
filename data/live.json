@@ -44,7 +44,7 @@
    "id": "yt:p7c4OWqlZ-U",
    "platform": "youtube",
    "member": "dokibird",
-   "title": "【HATSUNE MIKU: COLORFUL STAGE】Practicing with team purple!【Dokibird】",
+   "title": "【HATSUNE MIKU: COLORFUL STAGE】Practicing with team purple! Happy 5th Anniversary【Dokibird】",
    "url": "https://www.youtube.com/watch?v=p7c4OWqlZ-U",
    "thumb": "https://i.ytimg.com/vi/p7c4OWqlZ-U/mqdefault.jpg",
    "startedAt": "2026-12-08T03:00:00Z",
@@ -71,6 +71,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:316395927912",
+   "platform": "twitch",
+   "member": "michi-mochievee",
+   "title": "WHO TF IS THIS GUY?? | !original !cover !stoneforged !gg !sweater !tts !socials",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/michimochievee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
+   "startedAt": "2026-12-08T01:54:40Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
