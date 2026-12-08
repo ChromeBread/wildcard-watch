@@ -61,16 +61,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:p7c4OWqlZ-U",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【HATSUNE MIKU: COLORFUL STAGE】Practicing with team purple! Happy 5th Anniversary【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=p7c4OWqlZ-U",
-   "thumb": "https://i.ytimg.com/vi/p7c4OWqlZ-U/mqdefault.jpg",
-   "startedAt": "2026-12-08T03:01:21Z",
-   "state": "live"
-  },
-  {
    "id": "yt:QvNjJZRJ9M0",
    "platform": "youtube",
    "member": "tsunamicat",
@@ -89,6 +79,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:p7c4OWqlZ-U",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【HATSUNE MIKU: COLORFUL STAGE】Practicing with team purple! Happy 5th Anniversary【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=p7c4OWqlZ-U",
+   "thumb": "https://i.ytimg.com/vi/p7c4OWqlZ-U/mqdefault.jpg",
+   "startedAt": "2026-12-08T03:01:21Z",
+   "state": "live"
   }
  ],
  "twitch": [
@@ -96,8 +96,8 @@
    "id": "tw:316395927912",
    "platform": "twitch",
    "member": "michi-mochievee",
-   "title": "WHO TF IS THIS GUY?? | !original !cover !stoneforged !gg !sweater !tts !socials",
-   "game": "Just Chatting",
+   "title": "TEAM RHYTHMIC PURPLE PRACTICE - HATSUNE MIKU: COLORFUL STAGE !colorfulstage #ad | !original !cover !stoneforged !gg !sweater !tts !socials",
+   "game": "HATSUNE MIKU: COLORFUL STAGE!",
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-08T01:54:40Z",
