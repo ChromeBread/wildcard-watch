@@ -1,6 +1,35 @@
 {
  "streams": [
   {
+   "id": "tw:316399060072",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "【PEAK】Dv2 No Loss Santos back in the game (ft. Leia, Daiya, Hyuni)!original !cover !social",
+   "game": "PEAK",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-08T15:23:40Z"
+  },
+  {
+   "id": "yt:IzEoSaaCdQ0",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【PEAK】Dv2 No Loss Santos back in the game (ft. Leia, Daiya, Hyuni)【RioFukai 】",
+   "url": "https://www.youtube.com/watch?v=IzEoSaaCdQ0",
+   "thumb": "https://i.ytimg.com/vi/IzEoSaaCdQ0/mqdefault.jpg",
+   "startedAt": "2026-12-08T15:23:27Z"
+  },
+  {
+   "id": "yt:NIhcM9CphxA",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【Karaoke歌枠】Sunday....? RioRadio!!【RioFukai｜深海璃零】",
+   "url": "https://www.youtube.com/watch?v=NIhcM9CphxA",
+   "thumb": "https://i.ytimg.com/vi/NIhcM9CphxA/mqdefault.jpg",
+   "startedAt": "2026-12-08T15:21:22Z",
+   "endedAt": "2026-12-08T15:22:07Z"
+  },
+  {
    "id": "tw:316398744680",
    "platform": "twitch",
    "member": "rachie",
