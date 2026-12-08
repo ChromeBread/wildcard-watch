@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:HYIEE-BI5vE",
+   "platform": "youtube",
+   "member": "phoebe",
+   "title": "【Petit Planet】 Oh no, I'm addicted...! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "url": "https://www.youtube.com/watch?v=HYIEE-BI5vE",
+   "thumb": "https://i.ytimg.com/vi/HYIEE-BI5vE/mqdefault.jpg",
+   "startedAt": "2026-12-08T22:01:44Z"
+  },
+  {
+   "id": "tw:318049491831",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【Petit Planet】 Oh no, I'm addicted...! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "Petit Planet",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-08T22:01:36Z"
+  },
+  {
    "id": "tw:316427744361",
    "platform": "twitch",
    "member": "rio-fukai",
