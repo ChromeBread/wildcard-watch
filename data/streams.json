@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318557798754",
+   "platform": "twitch",
+   "member": "rin-penrose",
+   "title": "Maybe the real Jingle Jam was the tidying game I already wanted to play along the way. Awww ✧ !discord !longs",
+   "game": "Enamelist: Tidy Up the Pin Collection",
+   "url": "https://www.twitch.tv/rinpenrose",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
+   "startedAt": "2026-12-09T19:02:12Z"
+  },
+  {
    "id": "tw:318557224418",
    "platform": "twitch",
    "member": "eerie",
