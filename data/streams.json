@@ -1,11 +1,20 @@
 {
  "streams": [
   {
+   "id": "yt:2noLB_pbC5E",
+   "platform": "youtube",
+   "member": "maefae",
+   "title": "Did You Miss Me? I've Been Holding A LOT In, So Let's Yap!【LATE NIGHT CHATTING】",
+   "url": "https://www.youtube.com/watch?v=2noLB_pbC5E",
+   "thumb": "https://i.ytimg.com/vi/2noLB_pbC5E/mqdefault.jpg",
+   "startedAt": "2026-12-09T02:51:36Z"
+  },
+  {
    "id": "tw:316400578152",
    "platform": "twitch",
    "member": "michi-mochievee",
-   "title": "WITNESS THE PERFECTION from Team Rhythmic Purple | !original !cover !stoneforged !gg !sweater !tts !socials",
-   "game": "Just Chatting",
+   "title": "WITNESS THE PERFECTION from Team Rhythmic Purple Leader #ad !colorfulstage | !original !cover !stoneforged !gg !sweater !tts !socials",
+   "game": "HATSUNE MIKU: COLORFUL STAGE!",
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-09T02:23:28Z"
