@@ -123,14 +123,14 @@
  ],
  "twitch": [
   {
-   "id": "tw:318557798754",
+   "id": "tw:318827746008",
    "platform": "twitch",
-   "member": "rin-penrose",
-   "title": "Maybe the real Jingle Jam was the tidying game I already wanted to play along the way. Awww ✧ !discord !longs",
-   "game": "Enamelist: Tidy Up the Pin Collection",
-   "url": "https://www.twitch.tv/rinpenrose",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
-   "startedAt": "2026-12-09T19:02:12Z",
+   "member": "phoebe",
+   "title": "【Warframe】 Newbie Plays Story... No Clem! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "Warframe",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-09T22:28:55Z",
    "state": "live"
   },
   {
@@ -142,17 +142,6 @@
    "url": "https://www.twitch.tv/eerie",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eerie-320x180.jpg",
    "startedAt": "2026-12-09T18:07:59Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:318827746008",
-   "platform": "twitch",
-   "member": "phoebe",
-   "title": "【Warframe】 Newbie Plays Story... No Clem! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "game": "Warframe",
-   "url": "https://www.twitch.tv/feebee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
-   "startedAt": "2026-12-09T22:28:55Z",
    "state": "live"
   }
  ],
