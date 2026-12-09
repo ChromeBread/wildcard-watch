@@ -21,16 +21,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:2noLB_pbC5E",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "Did You Miss Me? I've Been Holding A LOT In, So Let's Yap!【LATE NIGHT CHATTING】",
-   "url": "https://www.youtube.com/watch?v=2noLB_pbC5E",
-   "thumb": "https://i.ytimg.com/vi/2noLB_pbC5E/mqdefault.jpg",
-   "startedAt": "2026-12-09T02:51:36Z",
-   "state": "live"
-  },
-  {
    "id": "yt:4t6B47pQhb8",
    "platform": "youtube",
    "member": "maefae",
@@ -57,8 +47,8 @@
    "title": "【HATSUNE MIKU: COLORFUL STAGE】Go Team Purple !!!【Dokibird】",
    "url": "https://www.youtube.com/watch?v=y4YlNf6uNIA",
    "thumb": "https://i.ytimg.com/vi/y4YlNf6uNIA/mqdefault.jpg",
-   "startedAt": "2026-12-09T03:00:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-09T03:03:52Z",
+   "state": "live"
   },
   {
    "id": "yt:QvNjJZRJ9M0",
@@ -109,6 +99,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:2noLB_pbC5E",
+   "platform": "youtube",
+   "member": "maefae",
+   "title": "Did You Miss Me? I've Been Holding A LOT In, So Let's Yap!【LATE NIGHT CHATTING】",
+   "url": "https://www.youtube.com/watch?v=2noLB_pbC5E",
+   "thumb": "https://i.ytimg.com/vi/2noLB_pbC5E/mqdefault.jpg",
+   "startedAt": "2026-12-09T02:51:36Z",
+   "state": "live"
   }
  ],
  "twitch": [

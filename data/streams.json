@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:y4YlNf6uNIA",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【HATSUNE MIKU: COLORFUL STAGE】Go Team Purple !!!【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=y4YlNf6uNIA",
+   "thumb": "https://i.ytimg.com/vi/y4YlNf6uNIA/mqdefault.jpg",
+   "startedAt": "2026-12-09T03:03:52Z"
+  },
+  {
    "id": "yt:2noLB_pbC5E",
    "platform": "youtube",
    "member": "maefae",
