@@ -61,6 +61,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:puZ-Cofowos",
+   "platform": "youtube",
+   "member": "monii",
+   "title": "IM AN IDIOT / !EP !bagel",
+   "url": "https://www.youtube.com/watch?v=puZ-Cofowos",
+   "thumb": "https://i.ytimg.com/vi/puZ-Cofowos/mqdefault.jpg",
+   "startedAt": "2026-12-10T01:13:02Z",
+   "state": "live"
+  },
+  {
    "id": "yt:QvNjJZRJ9M0",
    "platform": "youtube",
    "member": "tsunamicat",
@@ -109,16 +119,6 @@
    "thumb": "https://i.ytimg.com/vi/iiCVf2AhuVs/mqdefault.jpg",
    "startedAt": "2026-12-10T01:00:22Z",
    "state": "live"
-  },
-  {
-   "id": "yt:7NLSn4XkGao",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Warframe】 Newbie Plays Story... No Clem! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=7NLSn4XkGao",
-   "thumb": "https://i.ytimg.com/vi/7NLSn4XkGao/mqdefault.jpg",
-   "startedAt": "2026-12-09T22:29:02Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -142,6 +142,17 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-09T22:28:55Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321530132830",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "IM AN IDIOT / !EP !bagel",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-10T01:12:58Z",
    "state": "live"
   },
   {
