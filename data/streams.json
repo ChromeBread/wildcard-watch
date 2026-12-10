@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:321832400352",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "Tekken's Down So We're Playing The BEST Blazblue Ever?!【BLAZEBLUE: CENTRAL FICTION】",
+   "game": "BlazBlue: Central Fiction",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-10T01:01:05Z"
+  },
+  {
    "id": "yt:iiCVf2AhuVs",
    "platform": "youtube",
    "member": "maefae",
@@ -14,7 +24,7 @@
    "platform": "twitch",
    "member": "ironmouse",
    "title": "HELLDIVERS 2 Just Got A Massive New Update - Wings of Annihilation | #HELLDIVERS2 | #ad| !HD2 | !tts | !merch",
-   "game": "Just Chatting",
+   "game": "HELLDIVERS 2",
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-10T00:09:42Z"
