@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:uFOP5OF_E4w",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Don't Miss This 1 Hour Only Karaoke!! (REAL)🎤🐟【KARAOKE】#karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=uFOP5OF_E4w",
+   "thumb": "https://i.ytimg.com/vi/uFOP5OF_E4w/mqdefault.jpg",
+   "startedAt": "2026-12-12T02:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:xHjLwZkYQtc",
    "platform": "youtube",
    "member": "alpha-betta",
@@ -39,16 +49,6 @@
    "thumb": "https://i.ytimg.com/vi/QhxiTmOE0YY/mqdefault.jpg",
    "startedAt": "2026-12-11T01:00:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:nxsCEM9e854",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "Finding 100 Cats!!! 【Travellin Cats in Christmas】",
-   "url": "https://www.youtube.com/watch?v=nxsCEM9e854",
-   "thumb": "https://i.ytimg.com/vi/nxsCEM9e854/mqdefault.jpg",
-   "startedAt": "2026-12-10T12:13:49Z",
-   "state": "live"
   },
   {
    "id": "yt:QR2-pWcrmkQ",
@@ -109,6 +109,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:nxsCEM9e854",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "Finding 100 Cats!!! 【Travellin Cats in Christmas】",
+   "url": "https://www.youtube.com/watch?v=nxsCEM9e854",
+   "thumb": "https://i.ytimg.com/vi/nxsCEM9e854/mqdefault.jpg",
+   "startedAt": "2026-12-10T12:13:49Z",
+   "state": "live"
   }
  ],
  "twitch": [
@@ -117,7 +127,7 @@
    "platform": "twitch",
    "member": "ironmouse",
    "title": "SHORTEST VTUBER IN THE UNIVERSE LOSES HER MIND | !glamb !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
-   "game": "Night Plane",
+   "game": "Just Chatting",
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-10T00:09:42Z",
