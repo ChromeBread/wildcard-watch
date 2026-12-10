@@ -11,23 +11,24 @@
    "startedAt": "2026-12-10T03:05:02Z"
   },
   {
+   "id": "tw:321530132830",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "IM AN IDIOT / !EP !bagel",
+   "url": "https://www.twitch.tv/videos/2954326222",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/308f9cf26b25e5f6011a_moniibagel_321530132830_1796865178//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-10T01:13:04Z",
+   "endedAt": "2026-12-10T03:10:52Z"
+  },
+  {
    "id": "yt:puZ-Cofowos",
    "platform": "youtube",
    "member": "monii",
    "title": "IM AN IDIOT / !EP !bagel",
    "url": "https://www.youtube.com/watch?v=puZ-Cofowos",
    "thumb": "https://i.ytimg.com/vi/puZ-Cofowos/mqdefault.jpg",
-   "startedAt": "2026-12-10T01:13:02Z"
-  },
-  {
-   "id": "tw:321530132830",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "IM AN IDIOT / !EP !bagel",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-10T01:12:58Z"
+   "startedAt": "2026-12-10T01:13:02Z",
+   "endedAt": "2026-12-10T03:10:55Z"
   },
   {
    "id": "tw:321832400352",
