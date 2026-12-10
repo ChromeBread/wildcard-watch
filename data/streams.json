@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:S0CxxZ7NLTY",
+   "platform": "youtube",
+   "member": "phoebe",
+   "title": "【TLoZ: Ocarina of Time】 Play and Yap!!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "url": "https://www.youtube.com/watch?v=S0CxxZ7NLTY",
+   "thumb": "https://i.ytimg.com/vi/S0CxxZ7NLTY/mqdefault.jpg",
+   "startedAt": "2026-12-10T22:03:17Z"
+  },
+  {
+   "id": "tw:318063236087",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【TLoZ: Ocarina of Time】 Play and Yap!!! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "The Legend of Zelda: Ocarina of Time",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-10T22:03:08Z"
+  },
+  {
    "id": "yt:yY5krDuibB8",
    "platform": "youtube",
    "member": "kirispica",
@@ -5091,6 +5110,7 @@
   "3QXQXVmpV_A",
   "3Ri1m0Kjb_Y",
   "3lFV62NzP0w",
+  "3uygM9d80Bg",
   "46SH8uJCJ10",
   "4WSm9YfktII",
   "4ymy5JzRpLI",
