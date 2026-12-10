@@ -51,6 +51,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:yY5krDuibB8",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "Finding 100 Cats!!! 【Travellin Cats in Christmas】",
+   "url": "https://www.youtube.com/watch?v=yY5krDuibB8",
+   "thumb": "https://i.ytimg.com/vi/yY5krDuibB8/mqdefault.jpg",
+   "startedAt": "2026-12-10T12:38:46Z",
+   "state": "live"
+  },
+  {
    "id": "yt:QR2-pWcrmkQ",
    "platform": "youtube",
    "member": "kirispica",
@@ -109,39 +119,18 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:nxsCEM9e854",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "Finding 100 Cats!!! 【Travellin Cats in Christmas】",
-   "url": "https://www.youtube.com/watch?v=nxsCEM9e854",
-   "thumb": "https://i.ytimg.com/vi/nxsCEM9e854/mqdefault.jpg",
-   "startedAt": "2026-12-10T12:13:49Z",
-   "state": "live"
   }
  ],
  "twitch": [
   {
-   "id": "tw:321601107548",
-   "platform": "twitch",
-   "member": "ironmouse",
-   "title": "SHORTEST VTUBER IN THE UNIVERSE LOSES HER MIND | !glamb !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/ironmouse",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
-   "startedAt": "2026-12-10T00:09:42Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316434896745",
+   "id": "tw:316407120744",
    "platform": "twitch",
    "member": "kirispica",
    "title": "Finding 100 Cats!!!",
    "game": "Just Chatting",
    "url": "https://www.twitch.tv/kirispica",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-10T12:13:41Z",
+   "startedAt": "2026-12-10T12:37:50Z",
    "state": "live"
   }
  ],
