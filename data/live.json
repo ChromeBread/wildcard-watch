@@ -41,6 +41,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:QhxiTmOE0YY",
+   "platform": "youtube",
+   "member": "maefae",
+   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with Rio Fukai【CHATTING / MUSIC】",
+   "url": "https://www.youtube.com/watch?v=QhxiTmOE0YY",
+   "thumb": "https://i.ytimg.com/vi/QhxiTmOE0YY/mqdefault.jpg",
+   "startedAt": "2026-12-11T01:02:38Z",
+   "state": "live"
+  },
+  {
    "id": "yt:4t6B47pQhb8",
    "platform": "youtube",
    "member": "maefae",
@@ -51,24 +61,14 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:QhxiTmOE0YY",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with Rio Fukai【CHATTING / MUSIC】",
-   "url": "https://www.youtube.com/watch?v=QhxiTmOE0YY",
-   "thumb": "https://i.ytimg.com/vi/QhxiTmOE0YY/mqdefault.jpg",
-   "startedAt": "2026-12-11T01:00:00Z",
-   "state": "upcoming"
-  },
-  {
    "id": "yt:JuKpVulQxS0",
    "platform": "youtube",
    "member": "rio-fukai",
    "title": "Two Adomin's analysis!! What are these songs trying to say? (ft. Mae Fae)【Rio Fukai】",
    "url": "https://www.youtube.com/watch?v=JuKpVulQxS0",
    "thumb": "https://i.ytimg.com/vi/JuKpVulQxS0/mqdefault.jpg",
-   "startedAt": "2026-12-11T01:00:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-11T01:06:23Z",
+   "state": "live"
   },
   {
    "id": "yt:QR2-pWcrmkQ",
@@ -141,6 +141,28 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-10T22:03:08Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321545642846",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with @RioFukai【CHATTING / MUSIC】",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-11T01:02:38Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316409318888",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "Let's talk abt Ado!! Two Adomin's analysis!!  (ft. Mae Fae) !original !cover !social",
+   "game": "Music",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-11T01:06:16Z",
    "state": "live"
   }
  ],
