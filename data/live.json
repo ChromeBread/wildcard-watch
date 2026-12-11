@@ -51,16 +51,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:zN_4yRAqqfs",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "【Letter Y Karaoke】Only Singing Songs That Start With Y! #歌枠 #karaoke",
-   "url": "https://www.youtube.com/watch?v=zN_4yRAqqfs",
-   "thumb": "https://i.ytimg.com/vi/zN_4yRAqqfs/mqdefault.jpg",
-   "startedAt": "2026-12-11T04:14:43Z",
-   "state": "live"
-  },
-  {
    "id": "yt:QR2-pWcrmkQ",
    "platform": "youtube",
    "member": "kirispica",
@@ -101,6 +91,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:zN_4yRAqqfs",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "【Letter Y Karaoke】Only Singing Songs That Start With Y! #歌枠 #karaoke",
+   "url": "https://www.youtube.com/watch?v=zN_4yRAqqfs",
+   "thumb": "https://i.ytimg.com/vi/zN_4yRAqqfs/mqdefault.jpg",
+   "startedAt": "2026-12-11T04:14:43Z",
+   "state": "live"
+  },
+  {
    "id": "yt:JuKpVulQxS0",
    "platform": "youtube",
    "member": "rio-fukai",
@@ -123,17 +123,6 @@
  ],
  "twitch": [
   {
-   "id": "tw:316409318888",
-   "platform": "twitch",
-   "member": "rio-fukai",
-   "title": "Let's talk abt Ado!! Two Adomin's analysis!!  (ft. Mae Fae) !original !cover !social",
-   "game": "Music",
-   "url": "https://www.twitch.tv/riofukai",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
-   "startedAt": "2026-12-11T01:06:16Z",
-   "state": "live"
-  },
-  {
    "id": "tw:316409758056",
    "platform": "twitch",
    "member": "kirispica",
@@ -142,6 +131,17 @@
    "url": "https://www.twitch.tv/kirispica",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
    "startedAt": "2026-12-11T04:14:33Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316409318888",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "Let's talk abt Ado!! Two Adomin's analysis!!  (ft. Mae Fae) !original !cover !social",
+   "game": "Music",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-11T01:06:16Z",
    "state": "live"
   },
   {
