@@ -51,6 +51,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:zN_4yRAqqfs",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "【Letter Y Karaoke】Only Singing Songs That Start With Y! #歌枠 #karaoke",
+   "url": "https://www.youtube.com/watch?v=zN_4yRAqqfs",
+   "thumb": "https://i.ytimg.com/vi/zN_4yRAqqfs/mqdefault.jpg",
+   "startedAt": "2026-12-11T04:14:43Z",
+   "state": "live"
+  },
+  {
    "id": "yt:QR2-pWcrmkQ",
    "platform": "youtube",
    "member": "kirispica",
@@ -58,16 +68,6 @@
    "url": "https://www.youtube.com/watch?v=QR2-pWcrmkQ",
    "thumb": "https://i.ytimg.com/vi/QR2-pWcrmkQ/mqdefault.jpg",
    "startedAt": "2026-12-13T03:00:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:zN_4yRAqqfs",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "【Letter Y Karaoke】Only Singing Songs That Start With Y! #歌枠 #karaoke",
-   "url": "https://www.youtube.com/watch?v=zN_4yRAqqfs",
-   "thumb": "https://i.ytimg.com/vi/zN_4yRAqqfs/mqdefault.jpg",
-   "startedAt": "2026-12-11T04:00:00Z",
    "state": "upcoming"
   },
   {
@@ -131,6 +131,17 @@
    "url": "https://www.twitch.tv/riofukai",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
    "startedAt": "2026-12-11T01:06:16Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316409758056",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Only singing songs that start with the letter Y!  | It's the Y chat challenge! Start your message with the letter Y... or else!",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-11T04:14:33Z",
    "state": "live"
   },
   {
