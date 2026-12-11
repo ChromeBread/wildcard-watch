@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:321618243292",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with @RioFukai【CHATTING / MUSIC】",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-11T02:15:10Z"
+  },
+  {
    "id": "yt:JuKpVulQxS0",
    "platform": "youtube",
    "member": "rio-fukai",
@@ -20,22 +30,22 @@
    "startedAt": "2026-12-11T01:06:16Z"
   },
   {
+   "id": "tw:321545642846",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with Rio Fukai【CHATTING / MUSIC】",
+   "url": "https://www.twitch.tv/videos/2955233801",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/511555a2350e6b9ba283_maefaech_321545642846_1796950958//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-11T01:02:43Z",
+   "endedAt": "2026-12-11T02:13:54Z"
+  },
+  {
    "id": "yt:QhxiTmOE0YY",
    "platform": "youtube",
    "member": "maefae",
    "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with Rio Fukai【CHATTING / MUSIC】",
    "url": "https://www.youtube.com/watch?v=QhxiTmOE0YY",
    "thumb": "https://i.ytimg.com/vi/QhxiTmOE0YY/mqdefault.jpg",
-   "startedAt": "2026-12-11T01:02:38Z"
-  },
-  {
-   "id": "tw:321545642846",
-   "platform": "twitch",
-   "member": "maefae",
-   "title": "WHY IS ADO'S VOICE SO ADDICTIVE?! We're Breaking It Down with @RioFukai【CHATTING / MUSIC】",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/maefaech",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
    "startedAt": "2026-12-11T01:02:38Z"
   },
   {
