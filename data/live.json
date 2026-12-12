@@ -1,16 +1,6 @@
 {
  "youtube": [
   {
-   "id": "yt:uFOP5OF_E4w",
-   "platform": "youtube",
-   "member": "alpha-betta",
-   "title": "Don't Miss This 1 Hour Only Karaoke!! (REAL)🎤🐟【KARAOKE】#karaoke #歌枠",
-   "url": "https://www.youtube.com/watch?v=uFOP5OF_E4w",
-   "thumb": "https://i.ytimg.com/vi/uFOP5OF_E4w/mqdefault.jpg",
-   "startedAt": "2026-12-12T02:04:58Z",
-   "state": "live"
-  },
-  {
    "id": "yt:QBNN6JZ3Juw",
    "platform": "youtube",
    "member": "alpha-betta",
@@ -69,6 +59,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:uFOP5OF_E4w",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Don't Miss This 1 Hour Only Karaoke!! (REAL)🎤🐟【KARAOKE】#karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=uFOP5OF_E4w",
+   "thumb": "https://i.ytimg.com/vi/uFOP5OF_E4w/mqdefault.jpg",
+   "startedAt": "2026-12-12T02:04:58Z",
+   "state": "live"
   },
   {
    "id": "yt:kpydOqKxYwk",
