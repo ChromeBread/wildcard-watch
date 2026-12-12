@@ -1,6 +1,26 @@
 {
  "youtube": [
   {
+   "id": "yt:6G5LqWZF0pA",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Please Don't Make Me Drink!!!【DRUNKEN GODDESS REFLUX】",
+   "url": "https://www.youtube.com/watch?v=6G5LqWZF0pA",
+   "thumb": "https://i.ytimg.com/vi/6G5LqWZF0pA/mqdefault.jpg",
+   "startedAt": "2026-12-18T12:00:00Z",
+   "state": "upcoming"
+  },
+  {
+   "id": "yt:0ucozW5woUI",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Making My First Custom Keyboard!⌨🐟【CHATTING】",
+   "url": "https://www.youtube.com/watch?v=0ucozW5woUI",
+   "thumb": "https://i.ytimg.com/vi/0ucozW5woUI/mqdefault.jpg",
+   "startedAt": "2026-12-16T12:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:xHjLwZkYQtc",
    "platform": "youtube",
    "member": "alpha-betta",
