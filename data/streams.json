@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:320243663319",
+   "platform": "twitch",
+   "member": "amalee",
+   "title": "🦋⚠️ MALWARE ARC ⚠️ Petit Planet -> Scuff Twins play Dark Souls with @cyyuvtuber | BLUE SCREEN BABE !bsb CODE \"AMALEE\" | !cons !cover !va",
+   "game": "Dark Souls",
+   "url": "https://www.twitch.tv/amalee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
+   "startedAt": "2026-12-12T20:03:30Z"
+  },
+  {
    "id": "tw:318585827810",
    "platform": "twitch",
    "member": "rin-penrose",
