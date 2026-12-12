@@ -31,16 +31,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:kpydOqKxYwk",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "We're About to EXPOSE Each Other After Two Years Together!【SPECIAL EVENT】",
-   "url": "https://www.youtube.com/watch?v=kpydOqKxYwk",
-   "thumb": "https://i.ytimg.com/vi/kpydOqKxYwk/mqdefault.jpg",
-   "startedAt": "2026-12-12T00:08:57Z",
-   "state": "live"
-  },
-  {
    "id": "yt:YVX5bxjhdfE",
    "platform": "youtube",
    "member": "dokibird",
@@ -81,6 +71,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:kpydOqKxYwk",
+   "platform": "youtube",
+   "member": "maefae",
+   "title": "We're About to EXPOSE Each Other After Two Years Together!【SPECIAL EVENT】",
+   "url": "https://www.youtube.com/watch?v=kpydOqKxYwk",
+   "thumb": "https://i.ytimg.com/vi/kpydOqKxYwk/mqdefault.jpg",
+   "startedAt": "2026-12-12T00:08:57Z",
+   "state": "live"
+  },
+  {
    "id": "yt:CxHj1IAduXI",
    "platform": "youtube",
    "member": "phoebe",
@@ -112,6 +112,17 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-11T22:14:44Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321629149020",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "We're About to EXPOSE Each Other After Two Years Together!【SPECIAL EVENT】",
+   "game": "Special Events",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-12T00:11:27Z",
    "state": "live"
   }
  ],

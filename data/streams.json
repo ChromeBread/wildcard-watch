@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:321629149020",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "We're About to EXPOSE Each Other After Two Years Together!【SPECIAL EVENT】",
+   "game": "Special Events",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-12T00:11:27Z"
+  },
+  {
    "id": "yt:kpydOqKxYwk",
    "platform": "youtube",
    "member": "maefae",
