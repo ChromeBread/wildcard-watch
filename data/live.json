@@ -39,16 +39,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:QvNjJZRJ9M0",
-   "platform": "youtube",
-   "member": "tsunamicat",
-   "title": "[LIVE] TIME TO BE A CHISMOSA - PLAYING THIS BED WE MADE",
-   "url": "https://www.youtube.com/watch?v=QvNjJZRJ9M0",
-   "thumb": "https://i.ytimg.com/vi/QvNjJZRJ9M0/mqdefault.jpg",
-   "startedAt": "2026-12-12T03:41:18Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -61,17 +51,6 @@
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-12T02:26:20Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:320235904471",
-   "platform": "twitch",
-   "member": "tsunamicat",
-   "title": "TIME TO BE A CHISMOSA 🌊 !doodlenami !gamersupps !coffee",
-   "game": "This Bed We Made",
-   "url": "https://www.twitch.tv/tsunamicat",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
-   "startedAt": "2026-12-12T03:32:17Z",
    "state": "live"
   }
  ],
