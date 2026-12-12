@@ -41,18 +41,6 @@
    "state": "upcoming"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:318844834008",
-   "platform": "twitch",
-   "member": "ironmouse",
-   "title": "[DROPS] Playing the #PathOfExile2 | #ad | !poe2 |!tts | !merch",
-   "game": "Path of Exile 2",
-   "url": "https://www.twitch.tv/ironmouse",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
-   "startedAt": "2026-12-12T02:26:20Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": []
 }
