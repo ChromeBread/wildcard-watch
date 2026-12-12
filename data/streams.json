@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318585827810",
+   "platform": "twitch",
+   "member": "rin-penrose",
+   "title": "Oh god he's playing a TRENDY GAME ✧ !discord !longs !twc",
+   "game": "Drunken Goddess Reflux",
+   "url": "https://www.twitch.tv/rinpenrose",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
+   "startedAt": "2026-12-12T19:01:19Z"
+  },
+  {
    "id": "yt:QvNjJZRJ9M0",
    "platform": "youtube",
    "member": "tsunamicat",
