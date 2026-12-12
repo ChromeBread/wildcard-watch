@@ -83,17 +83,6 @@
  ],
  "twitch": [
   {
-   "id": "tw:318585827810",
-   "platform": "twitch",
-   "member": "rin-penrose",
-   "title": "Oh god he's playing a TRENDY GAME ✧ !discord !longs !twc",
-   "game": "Drunken Goddess Reflux",
-   "url": "https://www.twitch.tv/rinpenrose",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
-   "startedAt": "2026-12-12T19:01:19Z",
-   "state": "live"
-  },
-  {
    "id": "tw:320243663319",
    "platform": "twitch",
    "member": "amalee",
@@ -102,6 +91,17 @@
    "url": "https://www.twitch.tv/amalee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
    "startedAt": "2026-12-12T20:03:30Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:318585827810",
+   "platform": "twitch",
+   "member": "rin-penrose",
+   "title": "Oh god he's playing a TRENDY GAME ✧ !discord !longs !twc",
+   "game": "Drunken Goddess Reflux",
+   "url": "https://www.twitch.tv/rinpenrose",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
+   "startedAt": "2026-12-12T19:01:19Z",
    "state": "live"
   }
  ],
