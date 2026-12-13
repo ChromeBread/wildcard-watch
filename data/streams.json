@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:iil038PHBK4",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] SHARK MART WITH SIRI, ARIES, AND NATT",
+   "url": "https://www.youtube.com/watch?v=iil038PHBK4",
+   "thumb": "https://i.ytimg.com/vi/iil038PHBK4/mqdefault.jpg",
+   "startedAt": "2026-12-13T00:01:42Z"
+  },
+  {
    "id": "tw:318078542071",
    "platform": "twitch",
    "member": "tsunamicat",
