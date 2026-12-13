@@ -51,16 +51,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:GiNiF9U8_gA",
-   "platform": "youtube",
-   "member": "rio-fukai",
-   "title": "【Drunken Goddess Reflux】Shots shots shots【RioFukai】",
-   "url": "https://www.youtube.com/watch?v=GiNiF9U8_gA",
-   "thumb": "https://i.ytimg.com/vi/GiNiF9U8_gA/mqdefault.jpg",
-   "startedAt": "2026-12-13T11:30:54Z",
-   "state": "live"
-  },
-  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -69,6 +59,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:GiNiF9U8_gA",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【Drunken Goddess Reflux】Shots shots shots【RioFukai】",
+   "url": "https://www.youtube.com/watch?v=GiNiF9U8_gA",
+   "thumb": "https://i.ytimg.com/vi/GiNiF9U8_gA/mqdefault.jpg",
+   "startedAt": "2026-12-13T11:30:54Z",
+   "state": "live"
   }
  ],
  "twitch": [
