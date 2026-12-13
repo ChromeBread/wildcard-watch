@@ -115,17 +115,6 @@
    "state": "live"
   },
   {
-   "id": "tw:319783276902",
-   "platform": "twitch",
-   "member": "idna",
-   "title": "Burglin' Gnomes with Team ironmouse girlies!! @ironmouse @terri_nunna_@eerie",
-   "game": "Burglin' Gnomes",
-   "url": "https://www.twitch.tv/whoisidna",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
-   "startedAt": "2026-12-12T23:48:40Z",
-   "state": "live"
-  },
-  {
    "id": "tw:318589232994",
    "platform": "twitch",
    "member": "eerie",
@@ -134,6 +123,17 @@
    "url": "https://www.twitch.tv/eerie",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eerie-320x180.jpg",
    "startedAt": "2026-12-12T23:49:01Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:319783276902",
+   "platform": "twitch",
+   "member": "idna",
+   "title": "Burglin' Gnomes with Team ironmouse girlies!! @ironmouse @terri_nunna_@eerie",
+   "game": "Burglin' Gnomes",
+   "url": "https://www.twitch.tv/whoisidna",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
+   "startedAt": "2026-12-12T23:48:40Z",
    "state": "live"
   }
  ],
