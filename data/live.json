@@ -69,16 +69,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:QR2-pWcrmkQ",
-   "platform": "youtube",
-   "member": "kirispica",
-   "title": "Song requests open!! 🎁【Singing & Piano】  Request a song! #karaoke #piano",
-   "url": "https://www.youtube.com/watch?v=QR2-pWcrmkQ",
-   "thumb": "https://i.ytimg.com/vi/QR2-pWcrmkQ/mqdefault.jpg",
-   "startedAt": "2026-12-13T04:00:21Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -102,17 +92,6 @@
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-13T03:59:57Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316419096040",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "Song requests open!! Singing & Piano - Request a song! !songlist",
-   "game": "Music",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-13T04:00:12Z",
    "state": "live"
   }
  ],
