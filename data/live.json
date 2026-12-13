@@ -67,8 +67,18 @@
    "title": "Song requests open!! 🎁【Singing & Piano】  Request a song! #karaoke #piano",
    "url": "https://www.youtube.com/watch?v=QR2-pWcrmkQ",
    "thumb": "https://i.ytimg.com/vi/QR2-pWcrmkQ/mqdefault.jpg",
-   "startedAt": "2026-12-13T03:00:00Z",
+   "startedAt": "2026-12-13T04:00:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:7g1DSIQEuiI",
+   "platform": "youtube",
+   "member": "monii",
+   "title": "Taking PERSONALITY TESTS : D / !EP !bagel",
+   "url": "https://www.youtube.com/watch?v=7g1DSIQEuiI",
+   "thumb": "https://i.ytimg.com/vi/7g1DSIQEuiI/mqdefault.jpg",
+   "startedAt": "2026-12-13T02:05:36Z",
+   "state": "live"
   },
   {
    "id": "yt:jIKy1AjXxuQ",
@@ -97,7 +107,7 @@
    "platform": "twitch",
    "member": "ironmouse",
    "title": "WILD CARD CLUB TEAM MOUSE  @eerie @whoisidna @Terri_nunna_  | !glamb !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
-   "game": "Burglin' Gnomes",
+   "game": "R.E.P.O.",
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-12T23:37:11Z",
@@ -134,6 +144,17 @@
    "url": "https://www.twitch.tv/whoisidna",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
    "startedAt": "2026-12-12T23:48:40Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321878951008",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "Taking PERSONALITY TESTS : D / !EP !bagel",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-13T02:05:30Z",
    "state": "live"
   }
  ],
