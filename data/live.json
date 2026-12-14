@@ -141,6 +141,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:SOUib0sGPnU",
+   "platform": "youtube",
+   "member": "phoebe",
+   "title": "【Warframe】 Baby Tenno Adventures on Venus! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "url": "https://www.youtube.com/watch?v=SOUib0sGPnU",
+   "thumb": "https://i.ytimg.com/vi/SOUib0sGPnU/mqdefault.jpg",
+   "startedAt": "2026-12-14T22:00:48Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:ekuJ8tFaRWs",
    "platform": "youtube",
    "member": "phoebe",
@@ -161,16 +171,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:SOUib0sGPnU",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Warframe】 Baby Tenno Adventures on Venus! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=SOUib0sGPnU",
-   "thumb": "https://i.ytimg.com/vi/SOUib0sGPnU/mqdefault.jpg",
-   "startedAt": "2026-12-14T22:00:00Z",
-   "state": "upcoming"
-  },
-  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -187,10 +187,21 @@
    "platform": "twitch",
    "member": "michi-mochievee",
    "title": "WE SO BACK~ DAY 2 NOT ENDING STREAM UNTIL WE FINISH YAKUZA 0 | !original !cover !stoneforged !gg !sweater !tts !socials",
-   "game": "Just Chatting",
+   "game": "I'm Only Sleeping",
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-13T03:59:57Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:318092049527",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【Warframe】 Baby Tenno Adventures on Venus! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
+   "game": "Warframe",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-14T22:00:32Z",
    "state": "live"
   }
  ],
