@@ -59,16 +59,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:sWrI3rOQhuI",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Petit Planet】 Searching for Meadowlyn and Event Friends! 🐝🌸【Phoebe Chan | フィービー・チャン】 #petitplanet",
-   "url": "https://www.youtube.com/watch?v=sWrI3rOQhuI",
-   "thumb": "https://i.ytimg.com/vi/sWrI3rOQhuI/mqdefault.jpg",
-   "startedAt": "2026-12-13T22:30:58Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -76,7 +66,7 @@
    "id": "tw:320260678615",
    "platform": "twitch",
    "member": "ironmouse",
-   "title": "SHORTEST VTUBER IN THE UNIVERSE LOSES HER MIND | !glamb !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
+   "title": "BRAND NEW STREAM | SHORTEST VTUBER IN THE UNIVERSE LOSES HER MIND | !glamb !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
    "game": "Just Chatting",
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
