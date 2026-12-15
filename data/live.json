@@ -149,16 +149,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:NPSs0WDwzLI",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【GUILTY GEAR STRIVE SAJAM SLAM】DAY 1 🐬【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=NPSs0WDwzLI",
-   "thumb": "https://i.ytimg.com/vi/NPSs0WDwzLI/mqdefault.jpg",
-   "startedAt": "2026-12-14T23:08:00Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -166,8 +156,8 @@
    "id": "tw:316468116202",
    "platform": "twitch",
    "member": "michi-mochievee",
-   "title": "[sleeping]~ DAY 2 NOT ENDING STREAM UNTIL WE FINISH YAKUZA 0 | !original !cover !stoneforged !gg !sweater !tts !socials",
-   "game": "I'm Only Sleeping",
+   "title": "DAY 3 NOT ENDING STREAM UNTIL WE FINISH YAKUZA 0 | !original !cover !stoneforged !gg !sweater !tts !socials",
+   "game": "Just Chatting",
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-13T03:59:57Z",
