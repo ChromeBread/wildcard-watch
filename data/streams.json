@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:320280648023",
+   "platform": "twitch",
+   "member": "amalee",
+   "title": "🦋⚠️ MALWARE ARC ⚠️ Playing SILVER PALACE an open-world detective action RPG! #ad -> LATER: Move Together Collab | !cons !cover !va !bsb",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/amalee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
+   "startedAt": "2026-12-15T19:09:04Z"
+  },
+  {
    "id": "yt:Cv2iVCz8NHI",
    "platform": "youtube",
    "member": "idna",
