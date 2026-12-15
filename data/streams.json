@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:es3X0H-aKo0",
+   "platform": "youtube",
+   "member": "eerie",
+   "title": "eerie - glitter from the sky",
+   "url": "https://www.youtube.com/watch?v=es3X0H-aKo0",
+   "thumb": "https://i.ytimg.com/vi/es3X0H-aKo0/mqdefault.jpg",
+   "startedAt": "2026-12-15T20:30:08Z"
+  },
+  {
    "id": "tw:318671745635",
    "platform": "twitch",
    "member": "eerie",
