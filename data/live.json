@@ -169,16 +169,6 @@
    "thumb": "https://i.ytimg.com/vi/hNihXZ28MkE/mqdefault.jpg",
    "startedAt": "2026-12-14T23:04:15Z",
    "state": "live"
-  },
-  {
-   "id": "yt:SOUib0sGPnU",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Warframe】 Baby Tenno Adventures on Venus! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=SOUib0sGPnU",
-   "thumb": "https://i.ytimg.com/vi/SOUib0sGPnU/mqdefault.jpg",
-   "startedAt": "2026-12-14T22:00:51Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -202,17 +192,6 @@
    "url": "https://www.twitch.tv/amalee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
    "startedAt": "2026-12-14T22:16:51Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:318092049527",
-   "platform": "twitch",
-   "member": "phoebe",
-   "title": "【Warframe】 Baby Tenno Adventures on Venus! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "game": "Warframe",
-   "url": "https://www.twitch.tv/feebee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
-   "startedAt": "2026-12-14T22:00:32Z",
    "state": "live"
   },
   {
