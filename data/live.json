@@ -153,17 +153,6 @@
  ],
  "twitch": [
   {
-   "id": "tw:320280648023",
-   "platform": "twitch",
-   "member": "amalee",
-   "title": "🦋⚠️ SHE'S HERE ⚠️ Playing SILVER PALACE an open-world detective action RPG! #ad !silverpalce -> LATER: Move Together Collab",
-   "game": "Silver Palace",
-   "url": "https://www.twitch.tv/amalee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
-   "startedAt": "2026-12-15T19:09:04Z",
-   "state": "live"
-  },
-  {
    "id": "tw:321689890268",
    "platform": "twitch",
    "member": "maefae",
