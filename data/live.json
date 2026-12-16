@@ -129,16 +129,6 @@
    "thumb": "https://i.ytimg.com/vi/OsPEf38DHt8/mqdefault.jpg",
    "startedAt": "2026-12-16T04:00:46Z",
    "state": "live"
-  },
-  {
-   "id": "yt:retP13AHAtM",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "I Played Blazblue Once and Now RAGNA Is Here?!【GUILTY GEAR -STRIVE-】#TeamArcCreatorsRagna",
-   "url": "https://www.youtube.com/watch?v=retP13AHAtM",
-   "thumb": "https://i.ytimg.com/vi/retP13AHAtM/mqdefault.jpg",
-   "startedAt": "2026-12-16T01:00:46Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -151,17 +141,6 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-16T04:00:40Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:321689890268",
-   "platform": "twitch",
-   "member": "maefae",
-   "title": "I Played Blazblue Once and Now RAGNA Is Here?!【GUILTY GEAR -STRIVE-】#TeamArcCreatorsRagna",
-   "game": "GUILTY GEAR -STRIVE-",
-   "url": "https://www.twitch.tv/maefaech",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
-   "startedAt": "2026-12-16T01:00:47Z",
    "state": "live"
   }
  ],
