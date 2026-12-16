@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318622926434",
+   "platform": "twitch",
+   "member": "eerie",
+   "title": "that freqing bunny is LIVE! 🌊🎧 !glitter",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/eerie",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eerie-320x180.jpg",
+   "startedAt": "2026-12-16T18:03:43Z"
+  },
+  {
    "id": "cz:16706592",
    "platform": "chzzk",
    "member": "terri",
@@ -5923,6 +5933,7 @@
   "Er7M7jFyDgs",
   "FFu9rx5KMb0",
   "FHXlVzm8ltA",
+  "FMSGkEizf50",
   "FMuc4b96d8I",
   "FXDW7i71mxw",
   "FwDWWMKz_uY",
