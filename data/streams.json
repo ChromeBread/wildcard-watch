@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "cz:16701310",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "테테스트",
+   "url": "https://chzzk.naver.com/video/16701310",
+   "thumb": "https://video-phinf.pstatic.net/20261216_238/1797430799470zYESC_JPEG/vklz1yLron_10.jpg",
+   "startedAt": "2026-12-16T14:19:14Z",
+   "endedAt": "2026-12-16T14:20:09Z"
+  },
+  {
    "id": "yt:0ucozW5woUI",
    "platform": "youtube",
    "member": "alpha-betta",
