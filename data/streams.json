@@ -30,23 +30,24 @@
    "startedAt": "2026-12-16T11:46:16Z"
   },
   {
+   "id": "tw:316482691946",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Making Wrestler Spica BIG and STRONG!! #WRESTLETUBER2026 | Wrestletuber 2026!",
+   "url": "https://www.twitch.tv/videos/2960258102",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/0a561550732c7e344ca9_kirispica_316482691946_1797418814//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-16T11:00:24Z",
+   "endedAt": "2026-12-16T13:49:55Z"
+  },
+  {
    "id": "yt:7HssegKvxws",
    "platform": "youtube",
    "member": "kirispica",
    "title": "Making Wrestler Spica BIG and STRONG!! 【#WRESTLETUBER2026】Wrestletuber 2026!",
    "url": "https://www.youtube.com/watch?v=7HssegKvxws",
    "thumb": "https://i.ytimg.com/vi/7HssegKvxws/mqdefault.jpg",
-   "startedAt": "2026-12-16T11:00:23Z"
-  },
-  {
-   "id": "tw:316482691946",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "Making Wrestler Spica BIG and STRONG!! #WRESTLETUBER2026 | Wrestletuber 2026!",
-   "game": "WWE 2K26",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-16T11:00:14Z"
+   "startedAt": "2026-12-16T11:00:23Z",
+   "endedAt": "2026-12-16T13:49:42Z"
   },
   {
    "id": "yt:OsPEf38DHt8",
