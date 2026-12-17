@@ -101,16 +101,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:ixJ6PvWv5QM",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【The Wildcard Club】 WHiMZY's SINGULAR MASSIVE BRAINCELL 🐝🌸【Phoebe Chan | フィービー・チャン】 #wildcardclub",
-   "url": "https://www.youtube.com/watch?v=ixJ6PvWv5QM",
-   "thumb": "https://i.ytimg.com/vi/ixJ6PvWv5QM/mqdefault.jpg",
-   "startedAt": "2026-12-17T05:07:43Z",
-   "state": "live"
-  },
-  {
    "id": "yt:77ENR7f03OU",
    "platform": "youtube",
    "member": "mage-mimi",
@@ -131,39 +121,6 @@
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-17T03:11:10Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:320297588183",
-   "platform": "twitch",
-   "member": "hackerling",
-   "title": "they trapped me in the virtual world with a team of whimzical whimzy",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/hackerling",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
-   "startedAt": "2026-12-17T04:30:21Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:320298085847",
-   "platform": "twitch",
-   "member": "phoebe",
-   "title": "【The Wildcard Club】 WHiMZY's SINGULAR MASSIVE BRAINCELL 🐝🌸【Phoebe Chan | フィービー・チャン】 #wildcardclub",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/feebee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
-   "startedAt": "2026-12-17T05:07:37Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316436514024",
-   "platform": "twitch",
-   "member": "hypa-vox",
-   "title": "⚡️⚠️hELLO! Rins 5 guys here! | !fortnite !merch !avatar sparkz !kofi !socials | !throne |",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/hypavox",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hypavox-320x180.jpg",
-   "startedAt": "2026-12-17T05:28:10Z",
    "state": "live"
   }
  ],
