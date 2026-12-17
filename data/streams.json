@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:W7s775a8cUE",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "making THE BIGGEST!! THE BEEFIEST!! SPICA WRESTLER!!!【#WRESTLETUBER2026】Wrestletuber 2026!",
+   "url": "https://www.youtube.com/watch?v=W7s775a8cUE",
+   "thumb": "https://i.ytimg.com/vi/W7s775a8cUE/mqdefault.jpg",
+   "startedAt": "2026-12-17T11:11:22Z"
+  },
+  {
+   "id": "tw:316464806633",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Making Wrestler Spica BIG and STRONG!! #WRESTLETUBER2026 | Wrestletuber 2026!",
+   "game": "WWE 2K26",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-17T11:11:06Z"
+  },
+  {
    "id": "tw:316436514024",
    "platform": "twitch",
    "member": "hypa-vox",
