@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:VznseXN_cJw",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] HANDCAM AND YAPPING",
+   "url": "https://www.youtube.com/watch?v=VznseXN_cJw",
+   "thumb": "https://i.ytimg.com/vi/VznseXN_cJw/mqdefault.jpg",
+   "startedAt": "2026-12-17T03:43:58Z"
+  },
+  {
    "id": "tw:320296748759",
    "platform": "twitch",
    "member": "tsunamicat",
