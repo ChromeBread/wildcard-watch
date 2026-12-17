@@ -119,16 +119,6 @@
    "thumb": "https://i.ytimg.com/vi/CP8ZfH8cAp4/mqdefault.jpg",
    "startedAt": "2026-12-16T23:12:41Z",
    "state": "live"
-  },
-  {
-   "id": "yt:ekuJ8tFaRWs",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "【Karaoke】Holiday Songs... and Memes?🐝🌸【Phoebe Chan | フィービー・チャン】#densetsuexe",
-   "url": "https://www.youtube.com/watch?v=ekuJ8tFaRWs",
-   "thumb": "https://i.ytimg.com/vi/ekuJ8tFaRWs/mqdefault.jpg",
-   "startedAt": "2026-12-16T22:01:19Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -141,17 +131,6 @@
    "url": "https://www.twitch.tv/rinpenrose",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
    "startedAt": "2026-12-16T20:00:25Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:318885602136",
-   "platform": "twitch",
-   "member": "phoebe",
-   "title": "【Karaoke】Holiday Songs... and Memes?🐝🌸【Phoebe Chan | フィービー・チャン】#densetsuexe",
-   "game": "Music",
-   "url": "https://www.twitch.tv/feebee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
-   "startedAt": "2026-12-16T22:01:13Z",
    "state": "live"
   }
  ],
