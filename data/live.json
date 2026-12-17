@@ -91,6 +91,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:VznseXN_cJw",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] WrestleTuber 2026 PREP - MAKING MY WRESTLER",
+   "url": "https://www.youtube.com/watch?v=VznseXN_cJw",
+   "thumb": "https://i.ytimg.com/vi/VznseXN_cJw/mqdefault.jpg",
+   "startedAt": null,
+   "state": "upcoming"
+  },
+  {
    "id": "yt:ixJ6PvWv5QM",
    "platform": "youtube",
    "member": "phoebe",
@@ -141,17 +151,6 @@
    "url": "https://www.twitch.tv/rinpenrose",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
    "startedAt": "2026-12-16T20:00:25Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316435924328",
-   "platform": "twitch",
-   "member": "rachie",
-   "title": "🅱️rofessah... it's 🅱️uzzlin time (NWOS #2) | !pc !album !social !orisong",
-   "game": "Professor Layton and the New World of Steam",
-   "url": "https://www.twitch.tv/rachie",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rachie-320x180.jpg",
-   "startedAt": "2026-12-17T01:56:41Z",
    "state": "live"
   },
   {
