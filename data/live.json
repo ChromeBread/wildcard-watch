@@ -131,16 +131,6 @@
    "state": "live"
   },
   {
-   "id": "yt:Txjl6SCy-xA",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "Tekken Specifically Hates Me. Let's Finish RAGNA'S STORY!【GUILTY GEAR -STRIVE-】#TeamArcCreatorsRagna",
-   "url": "https://www.youtube.com/watch?v=Txjl6SCy-xA",
-   "thumb": "https://i.ytimg.com/vi/Txjl6SCy-xA/mqdefault.jpg",
-   "startedAt": "2026-12-17T01:01:03Z",
-   "state": "live"
-  },
-  {
    "id": "yt:CP8ZfH8cAp4",
    "platform": "youtube",
    "member": "dokibird",
@@ -216,17 +206,6 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-17T05:07:37Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:321936675808",
-   "platform": "twitch",
-   "member": "maefae",
-   "title": "Tekken Specifically Hates Me. Let's Finish RAGNA'S STORY!【GUILTY GEAR -STRIVE-】#TeamArcCreatorsRagna",
-   "game": "GUILTY GEAR -STRIVE-",
-   "url": "https://www.twitch.tv/maefaech",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
-   "startedAt": "2026-12-17T01:01:48Z",
    "state": "live"
   }
  ],
