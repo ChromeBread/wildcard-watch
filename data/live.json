@@ -184,6 +184,17 @@
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
    "startedAt": "2026-12-17T01:01:48Z",
    "state": "live"
+  },
+  {
+   "id": "tw:320297588183",
+   "platform": "twitch",
+   "member": "hackerling",
+   "title": "they trapped me in the virtual world",
+   "game": "VRChat",
+   "url": "https://www.twitch.tv/hackerling",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
+   "startedAt": "2026-12-17T04:30:21Z",
+   "state": "live"
   }
  ],
  "chzzk": []
