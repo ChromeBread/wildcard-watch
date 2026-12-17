@@ -97,8 +97,8 @@
    "title": "【The Wildcard Club】 WHiMZY's SINGULAR MASSIVE BRAINCELL 🐝🌸【Phoebe Chan | フィービー・チャン】 #wildcardclub",
    "url": "https://www.youtube.com/watch?v=ixJ6PvWv5QM",
    "thumb": "https://i.ytimg.com/vi/ixJ6PvWv5QM/mqdefault.jpg",
-   "startedAt": "2026-12-17T05:00:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-17T05:07:43Z",
+   "state": "live"
   },
   {
    "id": "yt:jIKy1AjXxuQ",
@@ -164,6 +164,28 @@
    "state": "live"
   },
   {
+   "id": "tw:318681800932",
+   "platform": "twitch",
+   "member": "rin-penrose",
+   "title": "FIVE GUYS get locked in a room EXTRAVAGANZA ✧ !discord !longs !plush",
+   "game": "VRChat",
+   "url": "https://www.twitch.tv/rinpenrose",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
+   "startedAt": "2026-12-17T05:00:49Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:320297588183",
+   "platform": "twitch",
+   "member": "hackerling",
+   "title": "they trapped me in the virtual world with a team of whimzical whimzy",
+   "game": "VRChat",
+   "url": "https://www.twitch.tv/hackerling",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
+   "startedAt": "2026-12-17T04:30:21Z",
+   "state": "live"
+  },
+  {
    "id": "tw:320296748759",
    "platform": "twitch",
    "member": "tsunamicat",
@@ -175,17 +197,6 @@
    "state": "live"
   },
   {
-   "id": "tw:320297588183",
-   "platform": "twitch",
-   "member": "hackerling",
-   "title": "they trapped me in the virtual world",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/hackerling",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
-   "startedAt": "2026-12-17T04:30:21Z",
-   "state": "live"
-  },
-  {
    "id": "tw:321936675808",
    "platform": "twitch",
    "member": "maefae",
@@ -194,6 +205,17 @@
    "url": "https://www.twitch.tv/maefaech",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
    "startedAt": "2026-12-17T01:01:48Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:320298085847",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【The Wildcard Club】 WHiMZY's SINGULAR MASSIVE BRAINCELL 🐝🌸【Phoebe Chan | フィービー・チャン】 #wildcardclub",
+   "game": "VRChat",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-17T05:07:37Z",
    "state": "live"
   }
  ],
