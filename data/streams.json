@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:xR5ofsa7Mnc",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【Drunken Goddess Reflux】I can fix her cuz I'm worse【RioFukai】",
+   "url": "https://www.youtube.com/watch?v=xR5ofsa7Mnc",
+   "thumb": "https://i.ytimg.com/vi/xR5ofsa7Mnc/mqdefault.jpg",
+   "startedAt": "2026-12-17T11:50:04Z"
+  },
+  {
+   "id": "tw:316464952169",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "【Drunken Goddess Reflux】I can fix her cuz I'm worse !original !cover !social",
+   "game": "Drunken Goddess Reflux",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-17T11:49:15Z"
+  },
+  {
    "id": "yt:W7s775a8cUE",
    "platform": "youtube",
    "member": "kirispica",
