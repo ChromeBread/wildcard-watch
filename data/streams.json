@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:77ENR7f03OU",
+   "platform": "youtube",
+   "member": "mage-mimi",
+   "title": "【 The Wildcard Club 】TEAM RIN COLLAB but this time... 3D!!!!!!!💜",
+   "url": "https://www.youtube.com/watch?v=77ENR7f03OU",
+   "thumb": "https://i.ytimg.com/vi/77ENR7f03OU/mqdefault.jpg",
+   "startedAt": "2026-12-17T04:46:11Z"
+  },
+  {
    "id": "tw:320297588183",
    "platform": "twitch",
    "member": "hackerling",
