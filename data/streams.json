@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "cz:16726742",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "영어 듣기평가 수고하셨습니다 🥲",
+   "url": "https://chzzk.naver.com/video/16726742",
+   "thumb": "https://video-phinf.pstatic.net/20261218_238/17975705346703d5ud_JPEG/9upkBX5MtT_08.jpg",
+   "startedAt": "2026-12-18T04:56:54Z",
+   "endedAt": "2026-12-18T05:08:54Z"
+  },
+  {
    "id": "tw:321650369502",
    "platform": "twitch",
    "member": "maefae",
@@ -34,10 +44,10 @@
    "platform": "twitch",
    "member": "hackerling",
    "title": "back in the virtual world....",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/hackerling",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
-   "startedAt": "2026-12-18T00:48:17Z"
+   "url": "https://www.twitch.tv/videos/2961709461",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2nvs31859zcd8/69b561845e697b575843_hackerling_320305647831_1797554897//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-18T00:48:22Z",
+   "endedAt": "2026-12-18T05:02:11Z"
   },
   {
    "id": "tw:318691293923",
