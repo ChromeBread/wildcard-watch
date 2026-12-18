@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318894659416",
+   "platform": "twitch",
+   "member": "amalee",
+   "title": "🦋⚠️ SHE'S HERE ⚠️ Petit Planet  -> LATER: High Cloud Quintet plays REPO | !va !bsb !cons",
+   "game": "Petit Planet",
+   "url": "https://www.twitch.tv/amalee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
+   "startedAt": "2026-12-18T01:00:18Z"
+  },
+  {
    "id": "tw:320305647831",
    "platform": "twitch",
    "member": "hackerling",
