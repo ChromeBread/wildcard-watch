@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:8Mm7tjJ6ktk",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Caroling at Your Aquarium!🎤🐟【KARAOKE】 #karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=8Mm7tjJ6ktk",
+   "thumb": "https://i.ytimg.com/vi/8Mm7tjJ6ktk/mqdefault.jpg",
+   "startedAt": "2026-12-25T12:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:lmrUDWKdmSk",
    "platform": "youtube",
    "member": "alpha-betta",
