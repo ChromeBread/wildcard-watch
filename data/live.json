@@ -125,5 +125,16 @@
    "state": "live"
   }
  ],
- "chzzk": []
+ "chzzk": [
+  {
+   "id": "cz:live22840364",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "아녕하세요",
+   "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
+   "thumb": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/26867808/live/22840364/record/63099075/thumbnail/image_480.jpg",
+   "startedAt": "2026-12-19T05:01:38Z",
+   "state": "live"
+  }
+ ]
 }
