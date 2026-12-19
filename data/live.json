@@ -81,16 +81,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:0TAeFZ-o_sY",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【#WRESTLETUBER2026】Day 1【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=0TAeFZ-o_sY",
-   "thumb": "https://i.ytimg.com/vi/0TAeFZ-o_sY/mqdefault.jpg",
-   "startedAt": "2026-12-19T22:17:26Z",
-   "state": "live"
-  },
-  {
    "id": "yt:5a3_3fToXO0",
    "platform": "youtube",
    "member": "kirispica",
@@ -131,6 +121,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:0TAeFZ-o_sY",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【#WRESTLETUBER2026】Day 1【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=0TAeFZ-o_sY",
+   "thumb": "https://i.ytimg.com/vi/0TAeFZ-o_sY/mqdefault.jpg",
+   "startedAt": "2026-12-19T22:17:26Z",
+   "state": "live"
+  },
+  {
    "id": "yt:wSaDUhfcNOE",
    "platform": "youtube",
    "member": "monii",
@@ -151,17 +151,6 @@
    "url": "https://www.twitch.tv/amalee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
    "startedAt": "2026-12-19T20:07:06Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:318706713700",
-   "platform": "twitch",
-   "member": "rin-penrose",
-   "title": "Somehow, Chuzzle returned ✧ !discord !longs !plush",
-   "game": "Chuzzle 2",
-   "url": "https://www.twitch.tv/rinpenrose",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
-   "startedAt": "2026-12-19T20:59:42Z",
    "state": "live"
   },
   {
