@@ -154,17 +154,6 @@
    "state": "live"
   },
   {
-   "id": "tw:321675470430",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "NEURO & EVIL CONCERT REACTION WITH MAGE MIMI! #NeuroEvilExtraLive / !EP !bagel",
-   "game": "Special Events",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-19T20:02:14Z",
-   "state": "live"
-  },
-  {
    "id": "tw:318706713700",
    "platform": "twitch",
    "member": "rin-penrose",
@@ -173,6 +162,17 @@
    "url": "https://www.twitch.tv/rinpenrose",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rinpenrose-320x180.jpg",
    "startedAt": "2026-12-19T20:59:42Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321675470430",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "NEURO & EVIL CONCERT REACTION WITH MAGE MIMI! #NeuroEvilExtraLive / !EP !bagel",
+   "game": "Special Events",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-19T20:02:14Z",
    "state": "live"
   }
  ],
