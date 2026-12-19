@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:lmrUDWKdmSk",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "PAM'S CHANNEL! @ObakePAM【CHRISTMAS CONCERT】",
+   "url": "https://www.youtube.com/watch?v=lmrUDWKdmSk",
+   "thumb": "https://i.ytimg.com/vi/lmrUDWKdmSk/mqdefault.jpg",
+   "startedAt": "2026-12-24T00:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:9duX9CrExGc",
    "platform": "youtube",
    "member": "alpha-betta",
