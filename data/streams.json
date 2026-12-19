@@ -30,23 +30,24 @@
    "startedAt": "2026-12-19T20:07:06Z"
   },
   {
+   "id": "tw:321675470430",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "NEURO & EVIL CONCERT REACTION WITH MAGE MIMI! #NeuroEvilExtraLive / !EP !bagel",
+   "url": "https://www.twitch.tv/videos/2963348658",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/62dc5f0e73d55cc72465_moniibagel_321675470430_1797710534//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-19T20:02:19Z",
+   "endedAt": "2026-12-19T23:01:12Z"
+  },
+  {
    "id": "yt:wSaDUhfcNOE",
    "platform": "youtube",
    "member": "monii",
    "title": "NEURO & EVIL CONCERT REACTION w/ @MageMimi #NeuroEvilExtraLive",
    "url": "https://www.youtube.com/watch?v=wSaDUhfcNOE",
    "thumb": "https://i.ytimg.com/vi/wSaDUhfcNOE/mqdefault.jpg",
-   "startedAt": "2026-12-19T20:02:18Z"
-  },
-  {
-   "id": "tw:321675470430",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "NEURO & EVIL CONCERT REACTION WITH MAGE MIMI! #NeuroEvilExtraLive / !EP !bagel",
-   "game": "Special Events",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-19T20:02:14Z"
+   "startedAt": "2026-12-19T20:02:18Z",
+   "endedAt": "2026-12-19T23:01:20Z"
   },
   {
    "id": "yt:Ncj2LKIroCU",
