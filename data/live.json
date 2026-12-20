@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:1xSAJ_FZkdg",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "Requests Karaoke Then COVER PREMIERE!🐟🎶【KARAOKE】 #karaoke #歌枠",
+   "url": "https://www.youtube.com/watch?v=1xSAJ_FZkdg",
+   "thumb": "https://i.ytimg.com/vi/1xSAJ_FZkdg/mqdefault.jpg",
+   "startedAt": "2026-12-20T12:03:08Z",
+   "state": "live"
+  },
+  {
    "id": "yt:Uw2QeSXzSVE",
    "platform": "youtube",
    "member": "alpha-betta",
@@ -38,16 +48,6 @@
    "url": "https://www.youtube.com/watch?v=9duX9CrExGc",
    "thumb": "https://i.ytimg.com/vi/9duX9CrExGc/mqdefault.jpg",
    "startedAt": "2026-12-20T14:00:00Z",
-   "state": "upcoming"
-  },
-  {
-   "id": "yt:1xSAJ_FZkdg",
-   "platform": "youtube",
-   "member": "alpha-betta",
-   "title": "Requests Karaoke Then COVER PREMIERE!🐟🎶【KARAOKE】 #karaoke #歌枠",
-   "url": "https://www.youtube.com/watch?v=1xSAJ_FZkdg",
-   "thumb": "https://i.ytimg.com/vi/1xSAJ_FZkdg/mqdefault.jpg",
-   "startedAt": "2026-12-20T12:00:00Z",
    "state": "upcoming"
   },
   {
@@ -121,6 +121,17 @@
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2026-12-19T23:18:05Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316872395633",
+   "platform": "twitch",
+   "member": "alpha-betta",
+   "title": "karaokeeeee then cover premiere! - !cover !music !555 !dono !throne !secret",
+   "game": "Music",
+   "url": "https://www.twitch.tv/alphabettavt",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_alphabettavt-320x180.jpg",
+   "startedAt": "2026-12-20T12:02:52Z",
    "state": "live"
   }
  ],
