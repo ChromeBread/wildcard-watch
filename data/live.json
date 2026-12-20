@@ -79,30 +79,8 @@
    "thumb": "https://i.ytimg.com/vi/4ADf_DstV_I/mqdefault.jpg",
    "startedAt": "2026-12-20T22:08:50Z",
    "state": "live"
-  },
-  {
-   "id": "yt:Wen0n_CopUU",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "My Fiance at the Water Temple is Waiting... (First Time Playing!)【LEGEND OF ZELDA: OCARINA OF TIME】",
-   "url": "https://www.youtube.com/watch?v=Wen0n_CopUU",
-   "thumb": "https://i.ytimg.com/vi/Wen0n_CopUU/mqdefault.jpg",
-   "startedAt": "2026-12-20T18:01:02Z",
-   "state": "live"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:321988740064",
-   "platform": "twitch",
-   "member": "maefae",
-   "title": "My Fiance at the Water Temple is Waiting... (First Time Playing!)【LEGEND OF ZELDA: OCARINA OF TIME】",
-   "game": "The Legend of Zelda: Ocarina of Time",
-   "url": "https://www.twitch.tv/maefaech",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
-   "startedAt": "2026-12-20T20:05:49Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": []
 }
