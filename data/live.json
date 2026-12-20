@@ -41,16 +41,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:4ADf_DstV_I",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【#WRESTLETUBER2026】Day 2【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=4ADf_DstV_I",
-   "thumb": "https://i.ytimg.com/vi/4ADf_DstV_I/mqdefault.jpg",
-   "startedAt": "2026-12-20T22:08:50Z",
-   "state": "live"
-  },
-  {
    "id": "yt:wR42cba0PKc",
    "platform": "youtube",
    "member": "idna",
@@ -79,6 +69,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:4ADf_DstV_I",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【#WRESTLETUBER2026】Day 2【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=4ADf_DstV_I",
+   "thumb": "https://i.ytimg.com/vi/4ADf_DstV_I/mqdefault.jpg",
+   "startedAt": "2026-12-20T22:08:50Z",
+   "state": "live"
   },
   {
    "id": "yt:Wen0n_CopUU",
