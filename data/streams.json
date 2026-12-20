@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:5a3_3fToXO0",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "Song requests open!! 🎄【Singing & Piano】  Request a song! #karaoke #piano",
+   "url": "https://www.youtube.com/watch?v=5a3_3fToXO0",
+   "thumb": "https://i.ytimg.com/vi/5a3_3fToXO0/mqdefault.jpg",
+   "startedAt": "2026-12-20T02:14:58Z"
+  },
+  {
+   "id": "tw:316476379625",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Song requests open!! 🎄 Singing & Piano! Request a song! !songlist",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-20T02:14:55Z"
+  },
+  {
    "id": "tw:321677848030",
    "platform": "twitch",
    "member": "ironmouse",
