@@ -1,23 +1,24 @@
 {
  "streams": [
   {
+   "id": "tw:316476379625",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Song requests open!! 🎄 Singing & Piano! Request a song! !songlist",
+   "url": "https://www.twitch.tv/videos/2963640396",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/35deb3da10777fdb72de_kirispica_316476379625_1797732895//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-20T02:15:05Z",
+   "endedAt": "2026-12-20T05:35:17Z"
+  },
+  {
    "id": "yt:5a3_3fToXO0",
    "platform": "youtube",
    "member": "kirispica",
    "title": "Song requests open!! 🎄【Singing & Piano】  Request a song! #karaoke #piano",
    "url": "https://www.youtube.com/watch?v=5a3_3fToXO0",
    "thumb": "https://i.ytimg.com/vi/5a3_3fToXO0/mqdefault.jpg",
-   "startedAt": "2026-12-20T02:14:58Z"
-  },
-  {
-   "id": "tw:316476379625",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "Song requests open!! 🎄 Singing & Piano! Request a song! !songlist",
-   "game": "Music",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-20T02:14:55Z"
+   "startedAt": "2026-12-20T02:14:58Z",
+   "endedAt": "2026-12-20T05:33:02Z"
   },
   {
    "id": "tw:321677848030",
