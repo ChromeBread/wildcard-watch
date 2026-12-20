@@ -1,14 +1,24 @@
 {
  "streams": [
   {
-   "id": "tw:321688046558",
+   "id": "tw:321988740064",
    "platform": "twitch",
    "member": "maefae",
    "title": "My Fiance at the Water Temple is Waiting... (First Time Playing!)【LEGEND OF ZELDA: OCARINA OF TIME】",
    "game": "The Legend of Zelda: Ocarina of Time",
    "url": "https://www.twitch.tv/maefaech",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
-   "startedAt": "2026-12-20T18:01:43Z"
+   "startedAt": "2026-12-20T20:05:49Z"
+  },
+  {
+   "id": "tw:321688046558",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "My Fiance at the Water Temple is Waiting... (First Time Playing!)【LEGEND OF ZELDA: OCARINA OF TIME】",
+   "url": "https://www.twitch.tv/videos/2964194487",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d2vi6trrdongqn/722e3c0b05c1a65f75d0_maefaech_321688046558_1797789703//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-20T18:01:48Z",
+   "endedAt": "2026-12-20T20:04:52Z"
   },
   {
    "id": "yt:Wen0n_CopUU",
@@ -56,7 +66,7 @@
    "title": "[광고] 아주르 프로밀리아 오늘은 스토리 보기!",
    "url": "https://chzzk.naver.com/video/16770981",
    "thumb": "https://video-phinf.pstatic.net/20261221_66/1797783165334NoOqW_JPEG/fKsKZekYeo_01.jpg",
-   "startedAt": "2026-12-20T09:38:29Z",
+   "startedAt": "2026-12-20T09:38:30Z",
    "endedAt": "2026-12-20T16:12:57Z"
   },
   {
@@ -6667,6 +6677,7 @@
   "pUYHSv82uec",
   "ph0JejNALfU",
   "puokED5GtUM",
+  "q500R8RkK-Y",
   "qHGdIg1Ekqw",
   "qTKk02XplO0",
   "qT_6dBxsxSA",
