@@ -1,23 +1,24 @@
 {
  "streams": [
   {
+   "id": "tw:316454834920",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "VICTORY KARAOKE!! I died... And then saved WrestleTuber!!",
+   "url": "https://www.twitch.tv/videos/2964761112",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/53db806b4eca3066765f_kirispica_316454834920_1797840557//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-21T08:09:28Z",
+   "endedAt": "2026-12-21T10:23:07Z"
+  },
+  {
    "id": "yt:ZZQn2FdrGp0",
    "platform": "youtube",
    "member": "kirispica",
    "title": "【VICTORY KARAOKE】 I died... And then saved WrestleTuber!!",
    "url": "https://www.youtube.com/watch?v=ZZQn2FdrGp0",
    "thumb": "https://i.ytimg.com/vi/ZZQn2FdrGp0/mqdefault.jpg",
-   "startedAt": "2026-12-21T08:09:27Z"
-  },
-  {
-   "id": "tw:316454834920",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "VICTORY KARAOKE!! I died... And then saved WrestleTuber!!",
-   "game": "Music",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-21T08:09:17Z"
+   "startedAt": "2026-12-21T08:09:27Z",
+   "endedAt": "2026-12-21T10:22:57Z"
   },
   {
    "id": "yt:D49OofYWyPE",
