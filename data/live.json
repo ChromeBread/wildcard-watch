@@ -94,17 +94,6 @@
    "state": "live"
   },
   {
-   "id": "tw:318136015607",
-   "platform": "twitch",
-   "member": "amalee",
-   "title": "🦋⚠️ Last Stream of 2026 ⚠️ Marvel Rivals RANKED push -> Silver Palace?  | !va !bsb !cons",
-   "game": "Silver Palace",
-   "url": "https://www.twitch.tv/amalee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
-   "startedAt": "2026-12-20T23:18:15Z",
-   "state": "live"
-  },
-  {
    "id": "tw:316481048297",
    "platform": "twitch",
    "member": "michi-mochievee",
@@ -113,6 +102,17 @@
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-21T04:12:43Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:318136015607",
+   "platform": "twitch",
+   "member": "amalee",
+   "title": "🦋⚠️ Last Stream of 2026 ⚠️ Marvel Rivals RANKED push -> Silver Palace?  | !va !bsb !cons",
+   "game": "Silver Palace",
+   "url": "https://www.twitch.tv/amalee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_amalee-320x180.jpg",
+   "startedAt": "2026-12-20T23:18:15Z",
    "state": "live"
   }
  ],
