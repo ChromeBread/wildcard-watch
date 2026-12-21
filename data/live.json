@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:F0oDLvs-i58",
+   "platform": "youtube",
+   "member": "alpha-betta",
+   "title": "WINTERAURA CHARITY CONCERT",
+   "url": "https://www.youtube.com/watch?v=F0oDLvs-i58",
+   "thumb": "https://i.ytimg.com/vi/F0oDLvs-i58/mqdefault.jpg",
+   "startedAt": "2026-12-27T22:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:Uw2QeSXzSVE",
    "platform": "youtube",
    "member": "alpha-betta",
