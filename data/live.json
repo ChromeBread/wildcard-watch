@@ -67,8 +67,8 @@
    "title": "【RESTARTED RELEASE PT. 2】 Reading YOUR Love Letters #BridgeTheDistance 🐝🌸 【Phoebe Chan | フィービー・チャン 】",
    "url": "https://www.youtube.com/watch?v=KWWR0S4dlxs",
    "thumb": "https://i.ytimg.com/vi/KWWR0S4dlxs/mqdefault.jpg",
-   "startedAt": "2026-12-21T23:15:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-21T23:24:58Z",
+   "state": "live"
   },
   {
    "id": "yt:HF_vnakXJr8",
@@ -91,6 +91,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:318142881655",
+   "platform": "twitch",
+   "member": "phoebe",
+   "title": "【RELEASE PARTY!】 Reading YOUR Love Letters #BridgeTheDistance 🐝🌸 【Phoebe Chan | フィービー・チャン 】",
+   "game": "Special Events",
+   "url": "https://www.twitch.tv/feebee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
+   "startedAt": "2026-12-21T23:24:53Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
