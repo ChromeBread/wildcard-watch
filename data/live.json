@@ -71,6 +71,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:INf9Lf0OzX4",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "Don't Shake the Snowglobe!!!【SNOWGLOBE KARAOKE】 Singing Christmas tunes!",
+   "url": "https://www.youtube.com/watch?v=INf9Lf0OzX4",
+   "thumb": "https://i.ytimg.com/vi/INf9Lf0OzX4/mqdefault.jpg",
+   "startedAt": "2026-12-23T03:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:Gmp6LqHhqoA",
    "platform": "youtube",
    "member": "kirispica",
@@ -91,6 +101,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:322970996315",
+   "platform": "twitch",
+   "member": "rachie",
+   "title": "insha'allah my macbook will not crash | !pc !album !social !orisong",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/rachie",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rachie-320x180.jpg",
+   "startedAt": "2026-12-22T02:30:05Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
