@@ -81,6 +81,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:lXO7DYKraVA",
+   "platform": "youtube",
+   "member": "idna",
+   "title": "[ COLLAB] Holiday Clubhouse Hangout with The Wildcard Club members!",
+   "url": "https://www.youtube.com/watch?v=lXO7DYKraVA",
+   "thumb": "https://i.ytimg.com/vi/lXO7DYKraVA/mqdefault.jpg",
+   "startedAt": "2026-12-23T05:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:rrwYMAJUlC4",
    "platform": "youtube",
    "member": "michi-mochievee",
@@ -88,6 +98,16 @@
    "url": "https://www.youtube.com/watch?v=rrwYMAJUlC4",
    "thumb": "https://i.ytimg.com/vi/rrwYMAJUlC4/mqdefault.jpg",
    "startedAt": "2026-12-24T04:00:00Z",
+   "state": "upcoming"
+  },
+  {
+   "id": "yt:QWS-okxjI3s",
+   "platform": "youtube",
+   "member": "mage-mimi",
+   "title": "【 The Wildcard Club 】3D Holiday Party with the girls!!!🎄🎁",
+   "url": "https://www.youtube.com/watch?v=QWS-okxjI3s",
+   "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
+   "startedAt": "2026-12-23T05:00:00Z",
    "state": "upcoming"
   },
   {
