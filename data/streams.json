@@ -21,23 +21,24 @@
    "startedAt": "2026-12-22T04:00:26Z"
   },
   {
+   "id": "tw:316485116777",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Find your fortune for 2027! 3D Tarot Readings for Christmas!!",
+   "url": "https://www.twitch.tv/videos/2965535768",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/c38640de9e9052a55a4d_kirispica_316485116777_1797909363//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-22T03:16:13Z",
+   "endedAt": "2026-12-22T06:07:53Z"
+  },
+  {
    "id": "yt:Gmp6LqHhqoA",
    "platform": "youtube",
    "member": "kirispica",
    "title": "Find your fortune for 2027!【3D Tarot Readings】 Merry Christmas!!",
    "url": "https://www.youtube.com/watch?v=Gmp6LqHhqoA",
    "thumb": "https://i.ytimg.com/vi/Gmp6LqHhqoA/mqdefault.jpg",
-   "startedAt": "2026-12-22T03:16:12Z"
-  },
-  {
-   "id": "tw:316485116777",
-   "platform": "twitch",
-   "member": "kirispica",
-   "title": "Find your fortune for 2027! 3D Tarot Readings for Christmas!!",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/kirispica",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
-   "startedAt": "2026-12-22T03:16:03Z"
+   "startedAt": "2026-12-22T03:16:12Z",
+   "endedAt": "2026-12-22T06:07:41Z"
   },
   {
    "id": "tw:322970996315",
