@@ -119,16 +119,6 @@
    "thumb": "https://i.ytimg.com/vi/4CV3CgPTjgQ/mqdefault.jpg",
    "startedAt": "2026-12-23T03:19:59Z",
    "state": "live"
-  },
-  {
-   "id": "yt:FmiA2Kcm4q4",
-   "platform": "youtube",
-   "member": "maefae",
-   "title": "SANTA IS THROWING HANDS THIS HOLIDAY SEASON! 🎅【FIGHT OF GODS】",
-   "url": "https://www.youtube.com/watch?v=FmiA2Kcm4q4",
-   "thumb": "https://i.ytimg.com/vi/FmiA2Kcm4q4/mqdefault.jpg",
-   "startedAt": "2026-12-23T01:00:46Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -185,17 +175,6 @@
    "url": "https://www.twitch.tv/hypavox",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hypavox-320x180.jpg",
    "startedAt": "2026-12-23T03:37:42Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:321785660508",
-   "platform": "twitch",
-   "member": "maefae",
-   "title": "SANTA IS THROWING HANDS THIS HOLIDAY SEASON! 🎅【FIGHT OF GODS】",
-   "game": "Special Events",
-   "url": "https://www.twitch.tv/maefaech",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
-   "startedAt": "2026-12-23T01:00:59Z",
    "state": "live"
   }
  ],
