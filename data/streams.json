@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:wZ1zNz5FnuI",
+   "platform": "youtube",
+   "member": "mage-mimi",
+   "title": "【 Splatoon 3 】My first Splatoon EVER!!!",
+   "url": "https://www.youtube.com/watch?v=wZ1zNz5FnuI",
+   "thumb": "https://i.ytimg.com/vi/wZ1zNz5FnuI/mqdefault.jpg",
+   "startedAt": "2026-12-23T02:48:15Z"
+  },
+  {
    "id": "tw:322860567130",
    "platform": "twitch",
    "member": "rachie",
