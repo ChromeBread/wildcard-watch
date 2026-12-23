@@ -87,8 +87,8 @@
    "title": "【 The Wildcard Club 】3D Holiday Party with the girls!!!🎄🎁",
    "url": "https://www.youtube.com/watch?v=QWS-okxjI3s",
    "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
-   "startedAt": "2026-12-23T05:00:00Z",
-   "state": "upcoming"
+   "startedAt": "2026-12-23T05:25:39Z",
+   "state": "live"
   },
   {
    "id": "yt:jIKy1AjXxuQ",
@@ -108,16 +108,6 @@
    "url": "https://www.youtube.com/watch?v=lXO7DYKraVA",
    "thumb": "https://i.ytimg.com/vi/lXO7DYKraVA/mqdefault.jpg",
    "startedAt": "2026-12-23T04:59:00Z",
-   "state": "live"
-  },
-  {
-   "id": "yt:4CV3CgPTjgQ",
-   "platform": "youtube",
-   "member": "mage-mimi",
-   "title": "【 Splatoon 3 】My first Splatoon EVER!!!",
-   "url": "https://www.youtube.com/watch?v=4CV3CgPTjgQ",
-   "thumb": "https://i.ytimg.com/vi/4CV3CgPTjgQ/mqdefault.jpg",
-   "startedAt": "2026-12-23T03:19:59Z",
    "state": "live"
   }
  ],
@@ -160,7 +150,7 @@
    "platform": "twitch",
    "member": "rachie",
    "title": "chatting → indoctrination (splatoon 3) → TWC xmas party! | !pc !album !social !orisong",
-   "game": "Splatoon 3",
+   "game": "Just Chatting",
    "url": "https://www.twitch.tv/rachie",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_rachie-320x180.jpg",
    "startedAt": "2026-12-23T02:26:15Z",
@@ -186,6 +176,17 @@
    "url": "https://www.twitch.tv/whoisidna",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
    "startedAt": "2026-12-23T04:58:49Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316462376424",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "WOAH 3D?! Wildcard VRC Party!! !original !cover !social",
+   "game": "VRChat",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-23T05:25:33Z",
    "state": "live"
   }
  ],
