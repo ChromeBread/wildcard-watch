@@ -157,17 +157,6 @@
    "state": "live"
   },
   {
-   "id": "tw:319910467558",
-   "platform": "twitch",
-   "member": "idna",
-   "title": "Cozy, Making New Year resolutions",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/whoisidna",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
-   "startedAt": "2026-12-23T04:58:49Z",
-   "state": "live"
-  },
-  {
    "id": "tw:316462376424",
    "platform": "twitch",
    "member": "rio-fukai",
@@ -176,6 +165,17 @@
    "url": "https://www.twitch.tv/riofukai",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
    "startedAt": "2026-12-23T05:25:33Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:319910467558",
+   "platform": "twitch",
+   "member": "idna",
+   "title": "Cozy, Making New Year resolutions",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/whoisidna",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
+   "startedAt": "2026-12-23T04:58:49Z",
    "state": "live"
   }
  ],
