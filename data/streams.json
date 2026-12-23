@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:INf9Lf0OzX4",
+   "platform": "youtube",
+   "member": "kirispica",
+   "title": "Don't Shake the Snowglobe!!!【SNOWGLOBE KARAOKE】 Singing Christmas tunes! Last stream of 2026!",
+   "url": "https://www.youtube.com/watch?v=INf9Lf0OzX4",
+   "thumb": "https://i.ytimg.com/vi/INf9Lf0OzX4/mqdefault.jpg",
+   "startedAt": "2026-12-23T10:28:23Z"
+  },
+  {
+   "id": "tw:316463559912",
+   "platform": "twitch",
+   "member": "kirispica",
+   "title": "Don't Shake the Snowglobe!!! Singing Christmas tunes! Last stream of 2026! !shake !main !closeup",
+   "game": "Music",
+   "url": "https://www.twitch.tv/kirispica",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kirispica-320x180.jpg",
+   "startedAt": "2026-12-23T10:28:15Z"
+  },
+  {
    "id": "yt:QWS-okxjI3s",
    "platform": "youtube",
    "member": "mage-mimi",
