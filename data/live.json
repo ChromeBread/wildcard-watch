@@ -67,7 +67,7 @@
    "title": "Don't Shake the Snowglobe!!!【SNOWGLOBE KARAOKE】 Singing Christmas tunes! Last stream of 2026!",
    "url": "https://www.youtube.com/watch?v=INf9Lf0OzX4",
    "thumb": "https://i.ytimg.com/vi/INf9Lf0OzX4/mqdefault.jpg",
-   "startedAt": "2026-12-23T03:00:00Z",
+   "startedAt": "2026-12-23T10:00:00Z",
    "state": "upcoming"
   },
   {
@@ -174,6 +174,17 @@
    "url": "https://www.twitch.tv/maefaech",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
    "startedAt": "2026-12-23T01:00:59Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:316511744490",
+   "platform": "twitch",
+   "member": "hypa-vox",
+   "title": "⚡️⚠️WHiMZY and guns, great combo | !fortnite !merch !avatar sparkz !kofi !socials | !throne |",
+   "game": "Splatoon 3",
+   "url": "https://www.twitch.tv/hypavox",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hypavox-320x180.jpg",
+   "startedAt": "2026-12-23T03:37:42Z",
    "state": "live"
   }
  ],
