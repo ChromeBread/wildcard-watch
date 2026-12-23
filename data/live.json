@@ -89,16 +89,6 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
-  },
-  {
-   "id": "yt:QWS-okxjI3s",
-   "platform": "youtube",
-   "member": "mage-mimi",
-   "title": "【 The Wildcard Club 】3D Holiday Party with the girls!!!🎄🎁",
-   "url": "https://www.youtube.com/watch?v=QWS-okxjI3s",
-   "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
-   "startedAt": "2026-12-23T05:25:39Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -111,17 +101,6 @@
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-23T04:31:20Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316462376424",
-   "platform": "twitch",
-   "member": "rio-fukai",
-   "title": "WOAH 3D?! Wildcard VRC Party!! !original !cover !social",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/riofukai",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
-   "startedAt": "2026-12-23T05:25:33Z",
    "state": "live"
   }
  ],
