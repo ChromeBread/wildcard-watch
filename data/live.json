@@ -99,16 +99,6 @@
    "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
    "startedAt": "2026-12-23T05:25:39Z",
    "state": "live"
-  },
-  {
-   "id": "yt:lXO7DYKraVA",
-   "platform": "youtube",
-   "member": "idna",
-   "title": "[ COLLAB] Holiday Clubhouse Hangout with The Wildcard Club members!",
-   "url": "https://www.youtube.com/watch?v=lXO7DYKraVA",
-   "thumb": "https://i.ytimg.com/vi/lXO7DYKraVA/mqdefault.jpg",
-   "startedAt": "2026-12-23T04:59:00Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -121,17 +111,6 @@
    "url": "https://www.twitch.tv/michimochievee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
    "startedAt": "2026-12-23T04:31:20Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:318150946423",
-   "platform": "twitch",
-   "member": "dokibird",
-   "title": "checking out christmas update rem with a gun | !song !merch !newvid",
-   "game": "Deadlock",
-   "url": "https://www.twitch.tv/dokibird",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_dokibird-320x180.jpg",
-   "startedAt": "2026-12-23T02:14:04Z",
    "state": "live"
   },
   {
@@ -154,17 +133,6 @@
    "url": "https://www.twitch.tv/riofukai",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
    "startedAt": "2026-12-23T05:25:33Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:319910467558",
-   "platform": "twitch",
-   "member": "idna",
-   "title": "Cozy, Making New Year resolutions",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/whoisidna",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
-   "startedAt": "2026-12-23T04:58:49Z",
    "state": "live"
   }
  ],
