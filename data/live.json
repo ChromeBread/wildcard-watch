@@ -81,16 +81,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:QWS-okxjI3s",
-   "platform": "youtube",
-   "member": "mage-mimi",
-   "title": "【 The Wildcard Club 】3D Holiday Party with the girls!!!🎄🎁",
-   "url": "https://www.youtube.com/watch?v=QWS-okxjI3s",
-   "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
-   "startedAt": "2026-12-23T05:25:39Z",
-   "state": "live"
-  },
-  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -99,6 +89,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:QWS-okxjI3s",
+   "platform": "youtube",
+   "member": "mage-mimi",
+   "title": "【 The Wildcard Club 】3D Holiday Party with the girls!!!🎄🎁",
+   "url": "https://www.youtube.com/watch?v=QWS-okxjI3s",
+   "thumb": "https://i.ytimg.com/vi/QWS-okxjI3s/mqdefault.jpg",
+   "startedAt": "2026-12-23T05:25:39Z",
+   "state": "live"
   },
   {
    "id": "yt:lXO7DYKraVA",
@@ -138,8 +138,8 @@
    "id": "tw:318150760439",
    "platform": "twitch",
    "member": "hackerling",
-   "title": "how come they let you play multiple games on stream hacker → SPLATOON 3 COLLAB, VRCHAT COLLAB",
-   "game": "Splatoon 3",
+   "title": "huge wildcard club vrchat christmas meetup!!!",
+   "game": "VRChat",
    "url": "https://www.twitch.tv/hackerling",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
    "startedAt": "2026-12-23T01:52:55Z",
