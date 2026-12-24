@@ -1,11 +1,21 @@
 {
  "streams": [
   {
+   "id": "tw:320376219607",
+   "platform": "twitch",
+   "member": "tsunamicat",
+   "title": "ROCKIN AROUND THE CHRISTMAS TREE 🌊 !doodlenami !gamersupps !coffee",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/tsunamicat",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
+   "startedAt": "2026-12-24T03:27:46Z"
+  },
+  {
    "id": "tw:320375426903",
    "platform": "twitch",
    "member": "hackerling",
    "title": "deadlock expert hackerling, in which everyone will be nice to me and not mean about my learning",
-   "game": "Just Chatting",
+   "game": "Deadlock",
    "url": "https://www.twitch.tv/hackerling",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
    "startedAt": "2026-12-24T02:28:30Z"
