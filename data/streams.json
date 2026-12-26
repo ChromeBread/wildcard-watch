@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:hB7iT-skGBQ",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] MERRY CHRISTMAS CHAT - Playing Detroit Become Human",
+   "url": "https://www.youtube.com/watch?v=hB7iT-skGBQ",
+   "thumb": "https://i.ytimg.com/vi/hB7iT-skGBQ/mqdefault.jpg",
+   "startedAt": "2026-12-26T03:22:53Z"
+  },
+  {
    "id": "tw:318960402520",
    "platform": "twitch",
    "member": "tsunamicat",
