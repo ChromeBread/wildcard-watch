@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:318960402520",
+   "platform": "twitch",
+   "member": "tsunamicat",
+   "title": "🎄 MERRY CHRISTMAS YA FILTHY ANIMAL 🎄 FIRST TIME PLAYTHROUGH! 🎄 !doodlenami !gamersupps !coffee",
+   "game": "Detroit: Become Human",
+   "url": "https://www.twitch.tv/tsunamicat",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
+   "startedAt": "2026-12-26T03:06:56Z"
+  },
+  {
    "id": "yt:j_-XYs00cEo",
    "platform": "youtube",
    "member": "dokibird",
