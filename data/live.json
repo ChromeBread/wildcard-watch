@@ -31,6 +31,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:J7Aj8TvZ7QA",
+   "platform": "youtube",
+   "member": "monii",
+   "title": "MERRY CHRISTMAS! Let's chat & plan our minecraft world together",
+   "url": "https://www.youtube.com/watch?v=J7Aj8TvZ7QA",
+   "thumb": "https://i.ytimg.com/vi/J7Aj8TvZ7QA/mqdefault.jpg",
+   "startedAt": "2026-12-26T23:42:25Z",
+   "state": "live"
+  },
+  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -43,14 +53,14 @@
  ],
  "twitch": [
   {
-   "id": "tw:319777779687",
+   "id": "tw:322070986080",
    "platform": "twitch",
-   "member": "idna",
-   "title": "OGenie Holiday Party in The Wildcard Clubhouse",
-   "game": "VRChat",
-   "url": "https://www.twitch.tv/whoisidna",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_whoisidna-320x180.jpg",
-   "startedAt": "2026-12-26T21:57:55Z",
+   "member": "monii",
+   "title": "MERRY CHRISTMAS! Let's chat & plan our minecraft world together ~  / !EP !bagel",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-26T23:42:19Z",
    "state": "live"
   }
  ],
