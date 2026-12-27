@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:320415512407",
+   "platform": "twitch",
+   "member": "hackerling",
+   "title": "click flick whoaaaaaa so whimzycal !clickflick",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/hackerling",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
+   "startedAt": "2026-12-27T21:41:01Z"
+  },
+  {
    "id": "yt:PYM3j5qXywI",
    "platform": "youtube",
    "member": "rin-penrose",
