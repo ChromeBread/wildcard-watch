@@ -39,30 +39,8 @@
    "thumb": "https://i.ytimg.com/vi/4lhleeAQ48I/mqdefault.jpg",
    "startedAt": "2026-12-27T01:14:14Z",
    "state": "live"
-  },
-  {
-   "id": "yt:J7Aj8TvZ7QA",
-   "platform": "youtube",
-   "member": "monii",
-   "title": "MERRY CHRISTMAS! Let's chat & plan our minecraft world together",
-   "url": "https://www.youtube.com/watch?v=J7Aj8TvZ7QA",
-   "thumb": "https://i.ytimg.com/vi/J7Aj8TvZ7QA/mqdefault.jpg",
-   "startedAt": "2026-12-26T23:42:25Z",
-   "state": "live"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:322070986080",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "MERRY CHRISTMAS! Let's chat & plan our minecraft world together ~  / !EP !bagel",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-26T23:42:19Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": []
 }
