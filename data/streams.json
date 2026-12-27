@@ -1,6 +1,15 @@
 {
  "streams": [
   {
+   "id": "yt:PYM3j5qXywI",
+   "platform": "youtube",
+   "member": "rin-penrose",
+   "title": "Click Flick WHiMZY ver. - Team Rin Penrose cover",
+   "url": "https://www.youtube.com/watch?v=PYM3j5qXywI",
+   "thumb": "https://i.ytimg.com/vi/PYM3j5qXywI/mqdefault.jpg",
+   "startedAt": "2026-12-27T19:00:08Z"
+  },
+  {
    "id": "tw:322081257696",
    "platform": "twitch",
    "member": "maefae",
@@ -7228,6 +7237,7 @@
   "0Rfjk-bYwDY",
   "0h-p8EEZiLM",
   "0x5c42zZcMc",
+  "17WKLHv2Wfo",
   "19lwN137xVU",
   "1H1PuR4AVuk",
   "1N2hRnCf98Y",
