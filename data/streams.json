@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:322081257696",
+   "platform": "twitch",
+   "member": "maefae",
+   "title": "Tekken Better NOT Have Maintenance Today (Viewer Matches)【TEKKEN 8】",
+   "game": "TEKKEN 8",
+   "url": "https://www.twitch.tv/maefaech",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_maefaech-320x180.jpg",
+   "startedAt": "2026-12-27T18:02:41Z"
+  },
+  {
    "id": "tw:316480003688",
    "platform": "twitch",
    "member": "rio-fukai",
@@ -7469,7 +7479,6 @@
   "othLgjCHlRw",
   "ow6BRmue93w",
   "pUYHSv82uec",
-  "ph0JejNALfU",
   "pqGcYaku0Co",
   "puokED5GtUM",
   "q500R8RkK-Y",
