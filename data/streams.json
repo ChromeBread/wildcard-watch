@@ -1,14 +1,24 @@
 {
  "streams": [
   {
+   "id": "tw:316530875242",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "We eat trash  @laphipi @mumudoko !original !cover !social",
+   "url": "https://www.twitch.tv/videos/2970164151",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8f84a1a99466cbb5e342_riofukai_316530875242_1798371945//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-27T11:45:53Z",
+   "endedAt": "2026-12-27T11:46:33Z"
+  },
+  {
    "id": "tw:316479836648",
    "platform": "twitch",
    "member": "rio-fukai",
    "title": "We eat trash  @laphipi @mumudoko !original !cover !social",
-   "game": "Dumpster Gang",
-   "url": "https://www.twitch.tv/riofukai",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
-   "startedAt": "2026-12-27T11:38:13Z"
+   "url": "https://www.twitch.tv/videos/2970160700",
+   "thumb": "https://static-cdn.jtvnw.net/cf_vods/d3vd9lfkzbru3h/8416cf9b50d8127782cf_riofukai_316479836648_1798371493//thumb/thumb0-320x180.jpg",
+   "startedAt": "2026-12-27T11:38:21Z",
+   "endedAt": "2026-12-27T11:42:53Z"
   },
   {
    "id": "tw:316506224873",
