@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "cz:16900629",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "니케 영업하기 준비중.... 니케 싹싹김치 ;",
+   "url": "https://chzzk.naver.com/video/16900629",
+   "thumb": "https://video-phinf.pstatic.net/20261229_266/1798472491637Eer9c_JPEG/M8icV7FBnx_10.jpg",
+   "startedAt": "2026-12-28T10:07:56Z",
+   "endedAt": "2026-12-28T15:41:25Z"
+  },
+  {
    "id": "tw:320422142167",
    "platform": "twitch",
    "member": "hackerling",
