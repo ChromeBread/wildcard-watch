@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:rEi9vchBPXk",
+   "platform": "youtube",
+   "member": "maefae",
+   "title": "We Put the Heroes and Villains in One Room... FULL Aegis-Link Collab!【PICO PARK 2】",
+   "url": "https://www.youtube.com/watch?v=rEi9vchBPXk",
+   "thumb": "https://i.ytimg.com/vi/rEi9vchBPXk/mqdefault.jpg",
+   "startedAt": "2026-12-29T00:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
