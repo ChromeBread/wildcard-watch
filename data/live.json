@@ -11,6 +11,18 @@
    "state": "upcoming"
   }
  ],
- "twitch": [],
+ "twitch": [
+  {
+   "id": "tw:316487810664",
+   "platform": "twitch",
+   "member": "michi-mochievee",
+   "title": "A SUDDEN STREAM DURING THE LIMINAL SPACE OF THE YEAR?! | !original !cover !stoneforged !gg !sweater !tts !socials",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/michimochievee",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_michimochievee-320x180.jpg",
+   "startedAt": "2026-12-29T09:14:11Z",
+   "state": "live"
+  }
+ ],
  "chzzk": []
 }
