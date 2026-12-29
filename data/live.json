@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:2oSwenZE1co",
+   "platform": "youtube",
+   "member": "kanra-deity",
+   "title": "【雑談・歌】2026年、最後の配信！一年間お疲れ様デス🩵（告知あり）【#甘楽デイティー 】",
+   "url": "https://www.youtube.com/watch?v=2oSwenZE1co",
+   "thumb": "https://i.ytimg.com/vi/2oSwenZE1co/mqdefault.jpg",
+   "startedAt": "2026-12-30T12:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
