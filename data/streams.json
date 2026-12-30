@@ -1,6 +1,25 @@
 {
  "streams": [
   {
+   "id": "yt:D9VPeFkKuLs",
+   "platform": "youtube",
+   "member": "rio-fukai",
+   "title": "【ZATSU】Last stream of the year! 2026 RECAP!!!【RioFukai｜深海璃零】",
+   "url": "https://www.youtube.com/watch?v=D9VPeFkKuLs",
+   "thumb": "https://i.ytimg.com/vi/D9VPeFkKuLs/mqdefault.jpg",
+   "startedAt": "2026-12-30T12:32:53Z"
+  },
+  {
+   "id": "tw:316545071978",
+   "platform": "twitch",
+   "member": "rio-fukai",
+   "title": "【ZATSU】Last stream of the year! 2026 RECAP!!!【RioFukai｜深海璃零】 !original !cover !social",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/riofukai",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riofukai-320x180.jpg",
+   "startedAt": "2026-12-30T12:32:45Z"
+  },
+  {
    "id": "yt:2oSwenZE1co",
    "platform": "youtube",
    "member": "kanra-deity",
