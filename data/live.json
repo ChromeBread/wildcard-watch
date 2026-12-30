@@ -1,14 +1,14 @@
 {
  "youtube": [
   {
-   "id": "yt:2oSwenZE1co",
+   "id": "yt:D9VPeFkKuLs",
    "platform": "youtube",
-   "member": "kanra-deity",
-   "title": "【雑談・歌】2026年、最後の配信！一年間お疲れ様デス🩵（告知あり）【#甘楽デイティー 】",
-   "url": "https://www.youtube.com/watch?v=2oSwenZE1co",
-   "thumb": "https://i.ytimg.com/vi/2oSwenZE1co/mqdefault.jpg",
-   "startedAt": "2026-12-30T12:01:59Z",
-   "state": "live"
+   "member": "rio-fukai",
+   "title": "【ZATSU】Last stream of the year! 2026 RECAP!!!【RioFukai｜深海璃零】",
+   "url": "https://www.youtube.com/watch?v=D9VPeFkKuLs",
+   "thumb": "https://i.ytimg.com/vi/D9VPeFkKuLs/mqdefault.jpg",
+   "startedAt": "2026-12-30T12:15:00Z",
+   "state": "upcoming"
   },
   {
    "id": "yt:KITsppM2cHc",
@@ -39,6 +39,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:2oSwenZE1co",
+   "platform": "youtube",
+   "member": "kanra-deity",
+   "title": "【雑談・歌】2026年、最後の配信！一年間お疲れ様デス🩵（告知あり）【#甘楽デイティー 】",
+   "url": "https://www.youtube.com/watch?v=2oSwenZE1co",
+   "thumb": "https://i.ytimg.com/vi/2oSwenZE1co/mqdefault.jpg",
+   "startedAt": "2026-12-30T12:01:59Z",
+   "state": "live"
   }
  ],
  "twitch": [
