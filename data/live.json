@@ -31,18 +31,6 @@
    "state": "upcoming"
   }
  ],
- "twitch": [
-  {
-   "id": "tw:318753703906",
-   "platform": "twitch",
-   "member": "eerie",
-   "title": "THIS IS THE END! let's celebrate a beautiful year with you~ ♥ 🌊🎧",
-   "game": "PERSONA3 RELOAD",
-   "url": "https://www.twitch.tv/eerie",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_eerie-320x180.jpg",
-   "startedAt": "2026-12-29T18:52:10Z",
-   "state": "live"
-  }
- ],
+ "twitch": [],
  "chzzk": []
 }
