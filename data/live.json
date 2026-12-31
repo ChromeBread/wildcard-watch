@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:KhhLdJqpXE8",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【NEW YEAR COUNTDOWN】Looking forward to 2027 【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=KhhLdJqpXE8",
+   "thumb": "https://i.ytimg.com/vi/KhhLdJqpXE8/mqdefault.jpg",
+   "startedAt": "2027-01-01T05:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:_TMGKPnfZX4",
    "platform": "youtube",
    "member": "rachie",
