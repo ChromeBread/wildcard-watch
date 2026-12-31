@@ -53,17 +53,6 @@
  ],
  "twitch": [
   {
-   "id": "tw:321833262942",
-   "platform": "twitch",
-   "member": "monii",
-   "title": "NEW YEARS PLANNING! Let's chat :D  / !EP !bagel",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/moniibagel",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
-   "startedAt": "2026-12-30T23:56:10Z",
-   "state": "live"
-  },
-  {
    "id": "tw:316994595187",
    "platform": "twitch",
    "member": "phoebe",
@@ -72,6 +61,17 @@
    "url": "https://www.twitch.tv/feebee",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
    "startedAt": "2026-12-30T23:01:41Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:321833262942",
+   "platform": "twitch",
+   "member": "monii",
+   "title": "NEW YEARS PLANNING! Let's chat :D  / !EP !bagel",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/moniibagel",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
+   "startedAt": "2026-12-30T23:56:10Z",
    "state": "live"
   }
  ],
