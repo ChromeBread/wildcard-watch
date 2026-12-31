@@ -29,16 +29,6 @@
    "thumb": "https://i.ytimg.com/vi/eXWWkDfikio/mqdefault.jpg",
    "startedAt": "2026-12-30T23:56:15Z",
    "state": "live"
-  },
-  {
-   "id": "yt:E5-hsVzTNtg",
-   "platform": "youtube",
-   "member": "phoebe",
-   "title": "LAST STREAM OF THE YEAR~! Yapping from Japan! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "url": "https://www.youtube.com/watch?v=E5-hsVzTNtg",
-   "thumb": "https://i.ytimg.com/vi/E5-hsVzTNtg/mqdefault.jpg",
-   "startedAt": "2026-12-30T23:01:49Z",
-   "state": "live"
   }
  ],
  "twitch": [
@@ -51,17 +41,6 @@
    "url": "https://www.twitch.tv/moniibagel",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_moniibagel-320x180.jpg",
    "startedAt": "2026-12-30T23:56:10Z",
-   "state": "live"
-  },
-  {
-   "id": "tw:316994595187",
-   "platform": "twitch",
-   "member": "phoebe",
-   "title": "LAST STREAM OF THE YEAR~! Yapping from Japan! 🐝🌸【Phoebe Chan | フィービー・チャン】 #densetsuexe",
-   "game": "Just Chatting",
-   "url": "https://www.twitch.tv/feebee",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_feebee-320x180.jpg",
-   "startedAt": "2026-12-30T23:01:41Z",
    "state": "live"
   }
  ],
