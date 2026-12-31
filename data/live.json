@@ -32,5 +32,16 @@
   }
  ],
  "twitch": [],
- "chzzk": []
+ "chzzk": [
+  {
+   "id": "cz:live23069787",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "2부! 연말기념 신년기념 주루마블... 목표 : 취하지않기☠️",
+   "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
+   "thumb": null,
+   "startedAt": "2026-12-31T14:33:39Z",
+   "state": "live"
+  }
+ ]
 }
