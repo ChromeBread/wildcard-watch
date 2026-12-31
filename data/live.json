@@ -1,6 +1,16 @@
 {
  "youtube": [
   {
+   "id": "yt:-6t9AZQcN5A",
+   "platform": "youtube",
+   "member": "tsunamicat",
+   "title": "[LIVE] DETROIT BECOME HUMAN - FIRST TIME PLAYTHROUGH",
+   "url": "https://www.youtube.com/watch?v=-6t9AZQcN5A",
+   "thumb": "https://i.ytimg.com/vi/-6t9AZQcN5A/mqdefault.jpg",
+   "startedAt": null,
+   "state": "upcoming"
+  },
+  {
    "id": "yt:_TMGKPnfZX4",
    "platform": "youtube",
    "member": "rachie",
