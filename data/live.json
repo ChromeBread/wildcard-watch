@@ -21,6 +21,16 @@
    "state": "upcoming"
   },
   {
+   "id": "yt:ZB1wvHKHNb8",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【SILKSONG SEA OF SORROW】Gone out fishing【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=ZB1wvHKHNb8",
+   "thumb": "https://i.ytimg.com/vi/ZB1wvHKHNb8/mqdefault.jpg",
+   "startedAt": "2027-01-02T01:00:00Z",
+   "state": "upcoming"
+  },
+  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -37,7 +47,7 @@
    "platform": "twitch",
    "member": "ironmouse",
    "title": "HAPPY NEW YEAR!  | !shirt !247 !starframe !weverse !cheeky !starforge !tts !merch",
-   "game": "Drunken Goddess Reflux",
+   "game": "Just Chatting",
    "url": "https://www.twitch.tv/ironmouse",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ironmouse-320x180.jpg",
    "startedAt": "2027-01-01T01:56:55Z",
