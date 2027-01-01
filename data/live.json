@@ -42,16 +42,5 @@
   }
  ],
  "twitch": [],
- "chzzk": [
-  {
-   "id": "cz:live23084274",
-   "platform": "chzzk",
-   "member": "terri",
-   "title": "2027을 산뜻하게 시작해볼까요? ㅎ",
-   "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
-   "thumb": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/26867808/live/23084274/record/63630946/thumbnail/image_480.jpg",
-   "startedAt": "2027-01-01T11:01:57Z",
-   "state": "live"
-  }
- ]
+ "chzzk": []
 }
