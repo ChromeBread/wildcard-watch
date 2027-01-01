@@ -21,16 +21,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:KhhLdJqpXE8",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【NEW YEAR COUNTDOWN】Looking forward to 2027 【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=KhhLdJqpXE8",
-   "thumb": "https://i.ytimg.com/vi/KhhLdJqpXE8/mqdefault.jpg",
-   "startedAt": "2027-01-01T05:16:24Z",
-   "state": "live"
-  },
-  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -39,6 +29,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:KhhLdJqpXE8",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【NEW YEAR COUNTDOWN】Looking forward to 2027 【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=KhhLdJqpXE8",
+   "thumb": "https://i.ytimg.com/vi/KhhLdJqpXE8/mqdefault.jpg",
+   "startedAt": "2027-01-01T05:16:24Z",
+   "state": "live"
   }
  ],
  "twitch": [
