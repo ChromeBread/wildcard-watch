@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "cz:16968952",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "2027을 산뜻하게 시작해볼까요? ㅎ",
+   "url": "https://chzzk.naver.com/video/16968952",
+   "thumb": "https://video-phinf.pstatic.net/20270102_82/1798821258933CkvlC_JPEG/ZKzo96BTzL_10.jpg",
+   "startedAt": "2027-01-01T11:07:44Z",
+   "endedAt": "2027-01-01T16:34:12Z"
+  },
+  {
    "id": "yt:KhhLdJqpXE8",
    "platform": "youtube",
    "member": "dokibird",
