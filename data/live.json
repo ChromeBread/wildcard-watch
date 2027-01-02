@@ -4,7 +4,7 @@
    "id": "yt:r-jsqT_K3ks",
    "platform": "youtube",
    "member": "kanra-deity",
-   "title": "【企画】初詣～⛩️🪬神様に挨拶をしよう...おみくじ祭り！✨【【#甘楽デイティー 】",
+   "title": "【企画】初詣～⛩️🪬神様に挨拶をしよう...おみくじ祭り！✨【#甘楽デイティー 】",
    "url": "https://www.youtube.com/watch?v=r-jsqT_K3ks",
    "thumb": "https://i.ytimg.com/vi/r-jsqT_K3ks/mqdefault.jpg",
    "startedAt": "2027-01-03T12:30:00Z",
@@ -72,6 +72,17 @@
    "url": "https://www.twitch.tv/tsunamicat",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
    "startedAt": "2027-01-02T03:23:48Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:318223765495",
+   "platform": "twitch",
+   "member": "hackerling",
+   "title": "new year same hackerling",
+   "game": "Just Chatting",
+   "url": "https://www.twitch.tv/hackerling",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
+   "startedAt": "2027-01-02T06:36:27Z",
    "state": "live"
   }
  ],
