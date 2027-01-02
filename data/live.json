@@ -74,5 +74,16 @@
    "state": "live"
   }
  ],
- "chzzk": []
+ "chzzk": [
+  {
+   "id": "cz:live23102039",
+   "platform": "chzzk",
+   "member": "terri",
+   "title": "니케니케니케니케ㅔㅔㅔㅔㅔ 도로시 제발 내입에ㅔㅔㅔㅔㅔㅔㅔㅔ💖",
+   "url": "https://chzzk.naver.com/live/0a2020b09b8cc7f2285b7ae5de2ce4d3",
+   "thumb": "https://livecloud-thumb.akamaized.net/chzzk/livecloud/KR/stream/26867808/live/23102039/record/63655445/thumbnail/image_480.jpg",
+   "startedAt": "2027-01-02T11:00:25Z",
+   "state": "live"
+  }
+ ]
 }
