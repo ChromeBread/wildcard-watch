@@ -21,16 +21,6 @@
    "state": "upcoming"
   },
   {
-   "id": "yt:ZB1wvHKHNb8",
-   "platform": "youtube",
-   "member": "dokibird",
-   "title": "【SILKSONG SEA OF SORROW】the fishing episode【Dokibird】",
-   "url": "https://www.youtube.com/watch?v=ZB1wvHKHNb8",
-   "thumb": "https://i.ytimg.com/vi/ZB1wvHKHNb8/mqdefault.jpg",
-   "startedAt": "2027-01-02T01:00:17Z",
-   "state": "live"
-  },
-  {
    "id": "yt:jIKy1AjXxuQ",
    "platform": "youtube",
    "member": "rachie",
@@ -39,6 +29,16 @@
    "thumb": "https://i.ytimg.com/vi/jIKy1AjXxuQ/mqdefault.jpg",
    "startedAt": "2028-11-30T13:15:00Z",
    "state": "upcoming"
+  },
+  {
+   "id": "yt:ZB1wvHKHNb8",
+   "platform": "youtube",
+   "member": "dokibird",
+   "title": "【SILKSONG SEA OF SORROW】the fishing episode【Dokibird】",
+   "url": "https://www.youtube.com/watch?v=ZB1wvHKHNb8",
+   "thumb": "https://i.ytimg.com/vi/ZB1wvHKHNb8/mqdefault.jpg",
+   "startedAt": "2027-01-02T01:00:17Z",
+   "state": "live"
   }
  ],
  "twitch": [
