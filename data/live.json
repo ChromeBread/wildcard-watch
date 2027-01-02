@@ -64,17 +64,6 @@
    "state": "live"
   },
   {
-   "id": "tw:320480363991",
-   "platform": "twitch",
-   "member": "tsunamicat",
-   "title": "🌊 HAVEN'T SEEN YOU SINCE LAST YEAR!! 🌊 FIRST TIME PLAYTHROUGH! 🌊 no spoilers/backseating pls  !doodlenami !gamersupps !coffee",
-   "game": "Detroit: Become Human",
-   "url": "https://www.twitch.tv/tsunamicat",
-   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
-   "startedAt": "2027-01-02T03:23:48Z",
-   "state": "live"
-  },
-  {
    "id": "tw:318223765495",
    "platform": "twitch",
    "member": "hackerling",
@@ -83,6 +72,17 @@
    "url": "https://www.twitch.tv/hackerling",
    "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hackerling-320x180.jpg",
    "startedAt": "2027-01-02T06:36:27Z",
+   "state": "live"
+  },
+  {
+   "id": "tw:320480363991",
+   "platform": "twitch",
+   "member": "tsunamicat",
+   "title": "🌊 HAVEN'T SEEN YOU SINCE LAST YEAR!! 🌊 FIRST TIME PLAYTHROUGH! 🌊 no spoilers/backseating pls  !doodlenami !gamersupps !coffee",
+   "game": "Detroit: Become Human",
+   "url": "https://www.twitch.tv/tsunamicat",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
+   "startedAt": "2027-01-02T03:23:48Z",
    "state": "live"
   }
  ],
