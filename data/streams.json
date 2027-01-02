@@ -1,6 +1,16 @@
 {
  "streams": [
   {
+   "id": "tw:320480363991",
+   "platform": "twitch",
+   "member": "tsunamicat",
+   "title": "🌊 HAVEN'T SEEN YOU SINCE LAST YEAR!! 🌊 FIRST TIME PLAYTHROUGH! 🌊 no spoilers/backseating pls  !doodlenami !gamersupps !coffee",
+   "game": "Detroit: Become Human",
+   "url": "https://www.twitch.tv/tsunamicat",
+   "thumb": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tsunamicat-320x180.jpg",
+   "startedAt": "2027-01-02T03:23:48Z"
+  },
+  {
    "id": "yt:ZB1wvHKHNb8",
    "platform": "youtube",
    "member": "dokibird",
